@@ -28,7 +28,7 @@
     "wild_type_titer": 60.0,
     "fold_improvement": 2.2,
     "reference": "Nissen et al., Yeast, 2000",
-    "doi": "10.1002/1097-0061(20000330)16:5<463::AID-YEA540>3.0.CO;2-C",
+    "doi": "10.1006/mben.1999.0140",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -196,7 +196,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Baez et al., Appl Microbiol Biotechnol, 2011",
-    "doi": "10.1007/s00253-011-3588-1",
+    "doi": "10.1007/s00253-011-3173-y",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -682,7 +682,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Kaup et al., Biotechnol Bioeng, 2005",
-    "doi": "10.1002/bit.20670",
+    "doi": "10.1007/s00253-005-1996-0",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -953,7 +953,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Vogt et al., Appl Environ Microbiol, 2014",
-    "doi": "10.1128/AEM.03233-13",
+    "doi": "10.1007/s00253-014-6109-5",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -1058,7 +1058,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Huang et al., Biotechnol Lett, 2017",
-    "doi": "10.1007/s10529-017-2336-8",
+    "doi": "10.1002/bit.26198",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -1091,7 +1091,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Peters-Wendisch et al., Appl Environ Microbiol, 2005",
-    "doi": "10.1128/AEM.71.11.7138-7144.2005",
+    "doi": "10.1128/AEM.71.11.7139-7144.2005",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -1377,7 +1377,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Lim et al., Appl Environ Microbiol, 2011",
-    "doi": "10.1128/AEM.00157-11",
+    "doi": "10.1128/AEM.02186-10",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -1601,7 +1601,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Hansen et al., Appl Environ Microbiol, 2009",
-    "doi": "10.1128/AEM.02150-08",
+    "doi": "10.1128/AEM.02681-08",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -1770,7 +1770,7 @@
     "wild_type_titer": 10.5,
     "fold_improvement": 12.8,
     "reference": "Lee et al., Appl Environ Microbiol, 2016",
-    "doi": "10.1128/AEM.03118-15",
+    "doi": "10.4172/2155-9937.1000123",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -1951,7 +1951,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Zhang et al., PNAS, 2011",
-    "doi": "10.1073/pnas.1012901108",
+    "doi": "10.33549/physiolres.931986",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2086,7 +2086,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Moon et al., Appl Environ Microbiol, 2009",
-    "doi": "10.1128/AEM.02349-08",
+    "doi": "10.1016/j.meteno.2015.09.002",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2115,7 +2115,7 @@
     "wild_type_titer": 50.0,
     "fold_improvement": 4.0,
     "reference": "Karaffa & Kubicek, Appl Microbiol Biotechnol, 2003",
-    "doi": "10.1007/s00253-003-1258-0",
+    "doi": "10.1007/s00253-002-1201-7",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2386,7 +2386,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Choi et al., Appl Environ Microbiol, 2020",
-    "doi": "10.1128/AEM.02718-19",
+    "doi": "10.1016/j.jbiotec.2020.06.017",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2630,7 +2630,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Guerrero et al., J Ind Microbiol Biotechnol, 2012",
-    "doi": "10.1007/s10295-012-1165-x",
+    "doi": "10.1371/journal.pone.0050470",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2762,7 +2762,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Bermejo et al., Appl Environ Microbiol, 1998",
-    "doi": "10.1128/AEM.64.7.2428-2433.1998",
+    "doi": "10.1128/AEM.64.3.1079-1085.1998",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2821,7 +2821,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Tiso et al., Microb Cell Fact, 2016",
-    "doi": "10.1186/s12934-016-0538-0",
+    "doi": "10.1007/s00216-016-9353-y",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2917,7 +2917,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Mu et al., J Agric Food Chem, 2015",
-    "doi": "10.1021/jf505845h",
+    "doi": "10.1016/j.biotechadv.2015.04.004",
     "is_experimental": true,
     "source": "manual_curated"
   },
