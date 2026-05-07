@@ -890,7 +890,7 @@
     "product_name": "L-Valine",
     "product_category": "amino_acid",
     "host_organism": "Corynebacterium glutamicum",
-    "titer_gL": 227.0,
+    "titer_gL": 140.0,
     "yield_gg": 0.4,
     "productivity_gLh": 4.73,
     "gene_knockouts": [
