@@ -14,6 +14,19 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .header h1{font-size:1.6em;margin-bottom:4px}
 .header .sub{opacity:.75;font-size:.85em}
 
+.about-banner{background:#fff;padding:16px 40px;border-bottom:1px solid #e2e8f0}
+.about-inner{max-width:900px;margin:0 auto}
+.about-title{font-size:.95em;font-weight:700;color:#1a365d;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.about-title .icon{font-size:1.1em}
+.about-text{font-size:.85em;color:#475569;line-height:1.6;margin-bottom:8px}
+.about-text b{color:#1e293b}
+.about-tags{display:flex;gap:6px;flex-wrap:wrap}
+.about-tag{display:inline-block;padding:3px 10px;border-radius:12px;font-size:.75em;background:#f1f5f9;color:#64748b}
+.about-toggle{background:none;border:none;color:var(--primary);cursor:pointer;font-size:.8em;padding:4px 0;margin-top:4px}
+.about-toggle:hover{text-decoration:underline}
+.about-detail{display:none;margin-top:10px;padding:12px;background:#f8fafc;border-radius:8px;font-size:.82em;color:#475569;line-height:1.7}
+.about-detail.show{display:block}
+
 .stats-bar{display:flex;gap:16px;padding:16px 40px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08);flex-wrap:wrap}
 .stat-card{flex:1;min-width:140px;text-align:center;padding:12px;border-radius:8px;background:#f8fafc}
 .stat-card .val{font-size:1.8em;font-weight:700;color:var(--primary)}
@@ -101,6 +114,32 @@ tr:hover{background:#f8faff;cursor:pointer}
 <div class="header">
   <h1>RAG Metabolic Engineering Database</h1>
   <div class="sub">LLM+DL Assisted Genome-scale Metabolic Network Multi-objective Optimization</div>
+</div>
+
+<div class="about-banner">
+  <div class="about-inner">
+    <div class="about-title"><span class="icon">🧬</span> About This Database</div>
+    <div class="about-text">
+      This platform curates <b>661 metabolic engineering cases</b> from 2,127 PubMed/PMC articles (2010–2025),
+      spanning <b>97 unique products</b> across <b>10 microbial hosts</b>. Each case includes experimental production data
+      (titer, yield, productivity) and genetic modifications (knockouts, overexpression, heterologous genes).
+    </div>
+    <div class="about-tags">
+      <span class="about-tag">LLM-assisted screening</span>
+      <span class="about-tag">Structured data extraction</span>
+      <span class="about-tag">GEMs &amp; FBA optimization</span>
+      <span class="about-tag">DBTL cycle</span>
+    </div>
+    <button class="about-toggle" onclick="this.textContent=this.textContent==='Show more ▾'?'Show less ▴':'Show more ▾';this.nextElementSibling.classList.toggle('show')">Show more ▾</button>
+    <div class="about-detail">
+      <b>Pipeline:</b> PubMed/PMC search (17 queries × 16 years) → LLM screening (Qwen-turbo, 33.1% pass rate) →
+      Structured JSON extraction (705 articles, 100% success) → Manual curation (112 cases) → Consolidated database (661 unique cases).<br>
+      <b>Application:</b> Supports genome-scale metabolic network (GEMs) multi-objective optimization design,
+      providing experimental baseline data for flux balance analysis (FBA), gene knockout/overexpression target prediction,
+      and Design-Build-Test-Learn (DBTL) cycle validation.<br>
+      <b>Source:</b> PhD research project — "Deep Learning Flux Boundary Constrained Optimization Design of Genome-scale Metabolic Networks".
+    </div>
+  </div>
 </div>
 
 <div class="stats-bar" id="statsBar"></div>
