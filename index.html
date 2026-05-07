@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metabolic Engineering Case Database</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f0f2f5;color:#333}
+:root{--primary:#2c6fce;--success:#10b981;--warn:#f59e0b;--danger:#ef4444}
+
+/* Header */
+.header{background:linear-gradient(135deg,#1a365d,#2c6fce);color:#fff;padding:20px 40px}
+.header h1{font-size:1.6em;margin-bottom:4px}
+.header .sub{opacity:.75;font-size:.85em}
+
+/* Stats bar */
+.stats-bar{display:flex;gap:16px;padding:16px 40px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08);flex-wrap:wrap}
+.stat-card{flex:1;min-width:140px;text-align:center;padding:12px;border-radius:8px;background:#f8fafc}
+.stat-card .val{font-size:1.8em;font-weight:700;color:var(--primary)}
+.stat-card .lbl{font-size:.78em;color:#64748b;margin-top:2px}
+
+/* Filters */
+.filters{display:flex;gap:10px;padding:14px 40px;background:#fff;border-top:1px solid #e2e8f0;flex-wrap:wrap;align-items:center}
+.filters input,.filters select{padding:8px 12px;border:1px solid #d1d5db;border-radius:6px;font-size:.88em}
+.filters input{flex:1;min-width:200px}
+.filters select{min-width:140px}
+.filters input:focus,.filters select:focus{outline:2px solid var(--primary);outline-offset:-1px}
+
+/* Tabs */
+.tabs{display:flex;gap:0;padding:0 40px;background:#fff;border-bottom:2px solid #e2e8f0}
+.tab-btn{padding:10px 20px;cursor:pointer;border:none;background:none;font-size:.9em;color:#64748b;border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .15s}
+.tab-btn:hover{color:#333}
+.tab-btn.active{color:var(--primary);border-bottom-color:var(--primary);font-weight:600}
+
+/* Content */
+.content{padding:20px 40px}
+.tab-content{display:none}
+.tab-content.active{display:block}
+
+/* Table */
+.table-wrap{overflow-x:auto;background:#fff;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+table{width:100%;border-collapse:collapse;font-size:.85em}
+th{background:#f8fafc;padding:10px 12px;text-align:left;font-weight:600;color:#475569;cursor:pointer;user-select:none;white-space:nowrap;border-bottom:2px solid #e2e8f0;position:sticky;top:0}
+th:hover{background:#eef2ff}
+th .arrow{margin-left:4px;opacity:.4}
+th.sorted .arrow{opacity:1}
+td{padding:8px 12px;border-bottom:1px solid #f1f5f9}
+tr:hover{background:#f8faff;cursor:pointer}
+.tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:.75em;font-weight:600}
+.tag-acid{background:#dbeafe;color:#1e40af}
+.tag-alcohol{background:#fef3c7;color:#92400e}
+.tag-terpenoid{background:#d1fae5;color:#065f46}
+.tag-amino{background:#fce7f3;color:#9d174d}
+.tag-aromatic{background:#ede9fe;color:#5b21b6}
+.tag-polymer{background:#e0f2fe;color:#0c4a6e}
+.tag-fatty{background:#fff7ed;color:#9a3412}
+.tag-specialty{background:#ecfdf5;color:#134e4a}
+
+/* Detail modal */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:1000;justify-content:center;align-items:center}
+.modal-overlay.show{display:flex}
+.modal{background:#fff;border-radius:12px;width:90%;max-width:700px;max-height:85vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.modal-header{padding:16px 20px;border-bottom:1px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center}
+.modal-header h3{font-size:1.1em;color:#1e293b}
+.modal-close{background:none;border:none;font-size:1.4em;cursor:pointer;color:#94a3b8;padding:4px 8px;border-radius:4px}
+.modal-close:hover{background:#f1f5f9;color:#333}
+.modal-body{padding:20px}
+.modal-body .field{margin-bottom:12px}
+.modal-body .field .flabel{font-size:.78em;color:#64748b;text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px}
+.modal-body .field .fval{font-size:.92em}
+.gene-list{display:flex;flex-wrap:wrap;gap:4px}
+.gene-badge{display:inline-block;padding:3px 8px;border-radius:4px;font-size:.8em;font-family:monospace}
+.gene-ko{background:#fee2e2;color:#991b1b}
+.gene-oe{background:#dcfce7;color:#166534}
+.gene-het{background:#dbeafe;color:#1e40af}
+
+/* Charts page */
+.charts-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:900px){.charts-grid{grid-template-columns:1fr}}
+.chart-card{background:#fff;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.chart-card h3{font-size:.9em;color:#475569;margin-bottom:8px}
+.chart-card canvas{max-height:320px}
+
+/* Pagination */
+.pagination{display:flex;gap:6px;padding:12px;justify-content:center;align-items:center}
+.pagination button{padding:6px 12px;border:1px solid #d1d5db;border-radius:6px;background:#fff;cursor:pointer;font-size:.85em}
+.pagination button:hover{background:#f8fafc}
+.pagination button:disabled{opacity:.4;cursor:default}
+.pagination .page-info{font-size:.85em;color:#64748b;margin:0 8px}
+
+.zero{text-align:center;padding:40px;color:#94a3b8}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>RAG Metabolic Engineering Database</h1>
+  <div class="sub">LLM+DL Assisted Genome-scale Metabolic Network Multi-objective Optimization</div>
+</div>
+
+<div class="stats-bar" id="statsBar"></div>
+
+<div class="filters">
+  <input type="text" id="searchInput" placeholder="Search product, organism, gene, pathway...">
+  <select id="filterCategory"><option value="">All Categories</option></select>
+  <select id="filterOrganism"><option value="">All Organisms</option></select>
+</div>
+
+<div class="tabs">
+  <button class="tab-btn active" onclick="switchTab('browse')">Browse Cases</button>
+  <button class="tab-btn" onclick="switchTab('charts')">Visualizations</button>
+  <button class="tab-btn" onclick="switchTab('genes')">Gene Targets</button>
+</div>
+
+<div class="content">
+
+  <!-- TAB: Browse -->
+  <div class="tab-content active" id="tab-browse">
+    <div class="table-wrap">
+      <table id="dataTable">
+        <thead>
+          <tr>
+            <th data-sort="product_name">Product ▾</th>
+            <th data-sort="product_category">Category ▾</th>
+            <th data-sort="host_organism">Organism ▾</th>
+            <th data-sort="titer_gL">Titer (g/L) ▾</th>
+            <th data-sort="yield_gg">Yield (g/g) ▾</th>
+            <th data-sort="gene_interventions">Genes ▾</th>
+            <th data-sort="source">Source ▾</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="pagination" id="pagination"></div>
+  </div>
+
+  <!-- TAB: Charts -->
+  <div class="tab-content" id="tab-charts">
+    <div class="charts-grid">
+      <div class="chart-card"><h3>Product Categories</h3><canvas id="chartCategory"></canvas></div>
+      <div class="chart-card"><h3>Host Organisms</h3><canvas id="chartOrganism"></canvas></div>
+      <div class="chart-card"><h3>Titer vs Yield (scatter)</h3><canvas id="chartScatter"></canvas></div>
+      <div class="chart-card"><h3>Titer Distribution</h3><canvas id="chartTiter"></canvas></div>
+      <div class="chart-card"><h3>Gene Interventions per Case</h3><canvas id="chartInterv"></canvas></div>
+      <div class="chart-card"><h3>Top 15 Products</h3><canvas id="chartProduct"></canvas></div>
+    </div>
+  </div>
+
+  <!-- TAB: Genes -->
+  <div class="tab-content" id="tab-genes">
+    <div class="charts-grid">
+      <div class="chart-card"><h3>Top Knockout Targets</h3><canvas id="chartKO"></canvas></div>
+      <div class="chart-card"><h3>Top Overexpression Targets</h3><canvas id="chartOE"></canvas></div>
+      <div class="chart-card" style="grid-column:1/-1"><h3>Intervention Type Distribution</h3><canvas id="chartType"></canvas></div>
+    </div>
+  </div>
+</div>
+
+<!-- Detail Modal -->
+<div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script>
+// ==================== DATA LOADING ====================
+let allData = [];
+let filteredData = [];
+let currentSort = {key:'titer_gL',dir:'desc'};
+let currentPage = 1;
+const PAGE_SIZE = 25;
+
+async function loadData(){
+  try{
+    const resp = await fetch('database/consolidated_db.json');
+    allData = await resp.json();
+  }catch(e){
+    document.body.innerHTML = '<div style="padding:40px;text-align:center;color:#ef4444"><h2>Failed to load data</h2><p>Run: python -m http.server 8080<br>Then open http://localhost:8080</p></div>';
+    return;
+  }
+  applyFilters();
+  renderStats();
+  populateFilterOptions();
+}
+
+// ==================== STATS ====================
+function renderStats(){
+  const total = allData.length;
+  const prods = new Set(allData.map(r=>r.product_name).filter(Boolean)).size;
+  const orgs = new Set(allData.map(r=>r.host_organism).filter(Boolean)).size;
+  const titers = allData.filter(r=>r.titer_gL!=null);
+  const avgTiter = titers.length ? (titers.reduce((s,r)=>s+r.titer_gL,0)/titers.length).toFixed(1) : '-';
+  document.getElementById('statsBar').innerHTML = `
+    <div class="stat-card"><div class="val">${total}</div><div class="lbl">Total Cases</div></div>
+    <div class="stat-card"><div class="val">${prods}</div><div class="lbl">Unique Products</div></div>
+    <div class="stat-card"><div class="val">${orgs}</div><div class="lbl">Organisms</div></div>
+    <div class="stat-card"><div class="val">${avgTiter}</div><div class="lbl">Avg Titer (g/L)</div></div>
+    <div class="stat-card"><div class="val">${titers.length}</div><div class="lbl">With Titer Data</div></div>
+  `;
+}
+
+function populateFilterOptions(){
+  const cats = new Set();
+  const orgs = new Set();
+  allData.forEach(r=>{
+    if(r.product_category) cats.add(r.product_category);
+    if(r.host_organism) orgs.add(r.host_organism);
+  });
+
+  const catSel = document.getElementById('filterCategory');
+  [...cats].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;catSel.appendChild(o)});
+
+  const orgSel = document.getElementById('filterOrganism');
+  [...orgs].sort().forEach(o=>{const opt=document.createElement('option');opt.value=o;opt.textContent=o;orgSel.appendChild(opt)});
+}
+
+// ==================== FILTER & SORT ====================
+function applyFilters(){
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  const cat = document.getElementById('filterCategory').value;
+  const org = document.getElementById('filterOrganism').value;
+
+  filteredData = allData.filter(r=>{
+    if(cat && r.product_category !== cat) return false;
+    if(org && r.host_organism !== org) return false;
+    if(q){
+      const hay = [
+        r.product_name,r.host_organism,r.product_category,
+        r.pathway_name,r.substrate,r.strain_name,r.title,
+        ...(r.gene_knockouts||[]),...(r.gene_overexpressed||[]),...(r.genes_heterologous||[])
+      ].filter(Boolean).join(' ').toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  sortData();
+  currentPage = 1;
+  renderTable();
+  renderPagination();
+}
+
+function sortData(){
+  const k = currentSort.key;
+  const d = currentSort.dir === 'asc' ? 1 : -1;
+  filteredData.sort((a,b)=>{
+    let va = a[k], vb = b[k];
+    if(va==null && vb==null) return 0;
+    if(va==null) return 1;
+    if(vb==null) return -1;
+    if(k==='product_name'||k==='host_organism'||k==='product_category'||k==='source'){
+      return String(va).localeCompare(String(vb)) * d;
+    }
+    if(k==='titer_gL'||k==='yield_gg'||k==='gene_interventions'){
+      return ((va||0)-(vb||0)) * d;
+    }
+    return 0;
+  });
+}
+
+function setSort(key){
+  if(currentSort.key === key){
+    currentSort.dir = currentSort.dir === 'asc' ? 'desc' : 'asc';
+  }else{
+    currentSort.key = key;
+    currentSort.dir = (key==='titer_gL'||key==='yield_gg'||key==='gene_interventions') ? 'desc' : 'asc';
+  }
+  applyFilters();
+}
+
+// ==================== TABLE ====================
+function renderTable(){
+  const tbody = document.querySelector('#dataTable tbody');
+  const start = (currentPage-1)*PAGE_SIZE;
+  const page = filteredData.slice(start, start+PAGE_SIZE);
+
+  // Update header arrows
+  document.querySelectorAll('th').forEach(th=>{
+    const sk = th.dataset.sort;
+    th.classList.toggle('sorted', sk===currentSort.key);
+    const arrow = th.querySelector('.arrow') || (()=>{const s=document.createElement('span');s.className='arrow';th.appendChild(s);return s})();
+    if(sk===currentSort.key) arrow.textContent = currentSort.dir==='asc'?'▲':'▼';
+    else arrow.textContent = '▾';
+  });
+
+  if(!page.length){
+    tbody.innerHTML = `<tr><td colspan="7" class="zero">No matching cases</td></tr>`;
+    return;
+  }
+
+  tbody.innerHTML = page.map(r=>{
+    const t = r.titer_gL!=null ? r.titer_gL.toFixed(2) : '-';
+    const y = r.yield_gg!=null ? r.yield_gg.toFixed(4) : '-';
+    const cat = r.product_category||'other';
+    const catTag = `<span class="tag tag-${cat}">${cat}</span>`;
+    const src = r.source==='manual_curated'?'✏️ Manual':'🤖 Extracted';
+    const pn = r.product_name||'<i style="color:#94a3b8">unknown</i>';
+    const org = r.host_organism||'<i style="color:#94a3b8">unknown</i>';
+    const gi = r.gene_interventions||0;
+    return `<tr onclick="showDetail('${r.pmid||r.case_id||''}')">
+      <td>${pn}</td><td>${catTag}</td><td>${org}</td>
+      <td>${t}</td><td>${y}</td><td>${gi}</td><td>${src}</td>
+    </tr>`;
+  }).join('');
+}
+
+function renderPagination(){
+  const total = Math.ceil(filteredData.length/PAGE_SIZE);
+  const p = currentPage;
+  let html = `<button ${p===1?'disabled':''} onclick="goPage(${p-1})">Prev</button>`;
+  for(let i=Math.max(1,p-2);i<=Math.min(total,p+2);i++){
+    html += `<button style="${i===p?'background:#2c6fce;color:#fff':''}" onclick="goPage(${i})">${i}</button>`;
+  }
+  html += `<button ${p===total||total===0?'disabled':''} onclick="goPage(${p+1})">Next</button>`;
+  html += `<span class="page-info">${filteredData.length} results | Page ${p}/${Math.max(total,1)}</span>`;
+  document.getElementById('pagination').innerHTML = html;
+}
+
+function goPage(n){
+  const total = Math.ceil(filteredData.length/PAGE_SIZE);
+  if(n<1||n>total) return;
+  currentPage = n;
+  renderTable();
+  renderPagination();
+}
+
+// ==================== DETAIL MODAL ====================
+function showDetail(id){
+  const r = allData.find(d=>(d.pmid||d.case_id||'')===id);
+  if(!r) return;
+
+  const cat = r.product_category||'other';
+  const title = r.title||r.product_name||'Case Detail';
+
+  let koHtml = '';
+  if(r.gene_knockouts&&r.gene_knockouts.length){
+    koHtml = '<div class="field"><div class="flabel">Gene Knockouts</div><div class="gene-list">'+
+      r.gene_knockouts.map(g=>`<span class="gene-badge gene-ko">${g}</span>`).join('')+'</div></div>';
+  }
+  let oeHtml = '';
+  if(r.gene_overexpressed&&r.gene_overexpressed.length){
+    oeHtml = '<div class="field"><div class="flabel">Overexpressed</div><div class="gene-list">'+
+      r.gene_overexpressed.map(g=>`<span class="gene-badge gene-oe">${g}</span>`).join('')+'</div></div>';
+  }
+  let hetHtml = '';
+  if(r.genes_heterologous&&r.genes_heterologous.length){
+    hetHtml = '<div class="field"><div class="flabel">Heterologous Genes</div><div class="gene-list">'+
+      r.genes_heterologous.map(g=>`<span class="gene-badge gene-het">${g}</span>`).join('')+'</div></div>';
+  }
+
+  document.getElementById('modal').innerHTML = `
+    <div class="modal-header">
+      <h3>${title}</h3>
+      <button class="modal-close" onclick="closeModal()">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="field"><div class="flabel">Product</div><div class="fval"><span class="tag tag-${cat}">${r.product_name||'Unknown'}</span></div></div>
+      <div class="field"><div class="flabel">Organism</div><div class="fval">${r.host_organism||'Unknown'}</div></div>
+      <div class="field"><div class="flabel">Strain</div><div class="fval">${r.strain_name||'-'}</div></div>
+      <div class="field"><div class="flabel">Titer</div><div class="fval">${r.titer_gL!=null?r.titer_gL.toFixed(2)+' g/L':'-'}</div></div>
+      <div class="field"><div class="flabel">Yield</div><div class="fval">${r.yield_gg!=null?r.yield_gg.toFixed(4)+' g/g':'-'}</div></div>
+      <div class="field"><div class="flabel">Productivity</div><div class="fval">${r.productivity_gLh!=null?r.productivity_gLh.toFixed(4)+' g/L/h':'-'}</div></div>
+      <div class="field"><div class="flabel">Pathway</div><div class="fval">${r.pathway_name||'-'}</div></div>
+      <div class="field"><div class="flabel">Substrate</div><div class="fval">${r.substrate||'-'}</div></div>
+      <div class="field"><div class="flabel">Culture Mode</div><div class="fval">${r.culture_mode||'-'}</div></div>
+      <div class="field"><div class="flabel">Total Gene Interventions</div><div class="fval">${r.gene_interventions||0}</div></div>
+      ${koHtml}${oeHtml}${hetHtml}
+      <div class="field"><div class="flabel">Reference</div><div class="fval">${r.reference||r.doi||'-'}</div></div>
+      <div class="field"><div class="flabel">Source</div><div class="fval">${r.source||'auto_extracted'}</div></div>
+    </div>`;
+
+  document.getElementById('modalOverlay').classList.add('show');
+}
+
+function closeModal(){
+  document.getElementById('modalOverlay').classList.remove('show');
+}
+
+// ==================== TABS ====================
+let chartsCreated = false;
+function switchTab(name){
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active',b.textContent.includes(name==='browse'?'Browse':name==='charts'?'Visual':'Gene')));
+  document.querySelectorAll('.tab-content').forEach(c=>c.classList.toggle('active',c.id.includes(name)));
+  if(name==='charts'&&!chartsCreated){renderCharts();chartsCreated=true;}
+  if(name==='genes'&&!document.getElementById('chartKO')?.__chart){renderGeneCharts();}
+}
+
+// ==================== CHARTS ====================
+function renderCharts(){
+  // Category pie
+  const cats = {};
+  allData.forEach(r=>{const c=r.product_category||'other';cats[c]=(cats[c]||0)+1});
+  new Chart(document.getElementById('chartCategory'),{
+    type:'doughnut',data:{labels:Object.keys(cats),datasets:[{data:Object.values(cats),backgroundColor:['#3b82f6','#f59e0b','#10b981','#ec4899','#8b5cf6','#06b6d4','#f97316','#14b8a6','#6366f1']}]},
+    options:{plugins:{legend:{position:'right',labels:{font:{size:11}}}}}
+  });
+
+  // Organism bar
+  const orgs = {};
+  allData.forEach(r=>{const o=r.host_organism||'unknown';orgs[o]=(orgs[o]||0)+1});
+  const topOrgs = Object.entries(orgs).sort((a,b)=>b[1]-a[1]).slice(0,12);
+  new Chart(document.getElementById('chartOrganism'),{
+    type:'bar',data:{labels:topOrgs.map(e=>e[0]),datasets:[{label:'Cases',data:topOrgs.map(e=>e[1]),backgroundColor:'#2c6fce'}]},
+    options:{indexAxis:'y',plugins:{legend:{display:false}}}
+  });
+
+  // Scatter: titer vs yield
+  const scatterData = allData.filter(r=>r.titer_gL!=null&&r.yield_gg!=null&&r.titer_gL<500&&r.yield_gg<2);
+  const scatterPts = scatterData.map(r=>({x:r.titer_gL,y:r.yield_gg}));
+  new Chart(document.getElementById('chartScatter'),{
+    type:'scatter',data:{datasets:[{label:'Titer vs Yield',data:scatterPts,backgroundColor:'#2c6fce33',borderColor:'#2c6fce',pointRadius:4}]},
+    options:{scales:{x:{title:{display:true,text:'Titer (g/L)'}},y:{title:{display:true,text:'Yield (g/g)'}}}}
+  });
+
+  // Titer histogram
+  const titers = allData.filter(r=>r.titer_gL!=null&&r.titer_gL<300).map(r=>r.titer_gL);
+  const bins = [0,1,5,10,25,50,100,200,300];
+  const binCounts = bins.slice(0,-1).map((_,i)=>titers.filter(v=>v>=bins[i]&&v<bins[i+1]).length);
+  new Chart(document.getElementById('chartTiter'),{
+    type:'bar',data:{labels:bins.slice(0,-1).map((b,i)=>b+'-'+bins[i+1]),datasets:[{label:'Cases',data:binCounts,backgroundColor:'#10b981'}]},
+    options:{plugins:{legend:{display:false}},scales:{x:{title:{display:true,text:'Titer (g/L)'}}}}
+  });
+
+  // Gene interventions histogram
+  const interv = allData.map(r=>r.gene_interventions||0).filter(v=>v<25);
+  const ibins = [0,3,6,9,12,15,25];
+  const ibinC = ibins.slice(0,-1).map((_,i)=>interv.filter(v=>v>=ibins[i]&&v<ibins[i+1]).length);
+  new Chart(document.getElementById('chartInterv'),{
+    type:'bar',data:{labels:ibins.slice(0,-1).map((b,i)=>b+'-'+(ibins[i+1]-1)),datasets:[{label:'Cases',data:ibinC,backgroundColor:'#f59e0b'}]},
+    options:{plugins:{legend:{display:false}},scales:{x:{title:{display:true,text:'Gene Interventions'}}}}
+  });
+
+  // Top products
+  const prods = {};
+  allData.forEach(r=>{const p=r.product_name||'unknown';prods[p]=(prods[p]||0)+1});
+  const topProd = Object.entries(prods).sort((a,b)=>b[1]-a[1]).slice(0,15);
+  new Chart(document.getElementById('chartProduct'),{
+    type:'bar',data:{labels:topProd.map(e=>e[0]),datasets:[{label:'Cases',data:topProd.map(e=>e[1]),backgroundColor:'#8b5cf6'}]},
+    options:{indexAxis:'y',plugins:{legend:{display:false}}}
+  });
+}
+
+function renderGeneCharts(){
+  const allKO = {};
+  const allOE = {};
+  const allHET = {};
+  allData.forEach(r=>{
+    (r.gene_knockouts||[]).forEach(g=>{allKO[g]=(allKO[g]||0)+1});
+    (r.gene_overexpressed||[]).forEach(g=>{allOE[g]=(allOE[g]||0)+1});
+    (r.genes_heterologous||[]).forEach(g=>{allHET[g]=(allHET[g]||0)+1});
+  });
+
+  const topKO = Object.entries(allKO).sort((a,b)=>b[1]-a[1]).slice(0,15);
+  const topOE = Object.entries(allOE).sort((a,b)=>b[1]-a[1]).slice(0,15);
+
+  new Chart(document.getElementById('chartKO'),{
+    type:'bar',data:{labels:topKO.map(e=>e[0]),datasets:[{label:'Cases',data:topKO.map(e=>e[1]),backgroundColor:'#ef4444'}]},
+    options:{indexAxis:'y',plugins:{legend:{display:false}}}
+  });
+  document.getElementById('chartKO').__chart = true;
+
+  new Chart(document.getElementById('chartOE'),{
+    type:'bar',data:{labels:topOE.map(e=>e[0]),datasets:[{label:'Cases',data:topOE.map(e=>e[1]),backgroundColor:'#22c55e'}]},
+    options:{indexAxis:'y',plugins:{legend:{display:false}}}
+  });
+  document.getElementById('chartOE').__chart = true;
+
+  const totalKO = Object.values(allKO).reduce((a,b)=>a+b,0);
+  const totalOE = Object.values(allOE).reduce((a,b)=>a+b,0);
+  const totalHET = Object.values(allHET).reduce((a,b)=>a+b,0);
+  new Chart(document.getElementById('chartType'),{
+    type:'bar',data:{labels:['Knockout','Overexpression','Heterologous'],datasets:[{label:'Total Modifications',data:[totalKO,totalOE,totalHET],backgroundColor:['#ef4444','#22c55e','#3b82f6']}]},
+    options:{plugins:{legend:{display:false}}}
+  });
+}
+
+// ==================== EVENTS ====================
+document.getElementById('searchInput').addEventListener('input',applyFilters);
+document.getElementById('filterCategory').addEventListener('change',applyFilters);
+document.getElementById('filterOrganism').addEventListener('change',applyFilters);
+document.querySelectorAll('th').forEach(th=>th.addEventListener('click',()=>setSort(th.dataset.sort)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+// Init
+loadData();
+</script>
+</body>
+</html>
