@@ -168,7 +168,7 @@ tr:hover{background:#f8faff;cursor:pointer}
       <div class="dl-row">
         <button class="dl-btn primary" onclick="downloadCSV()">Download CSV</button>
         <button class="dl-btn" onclick="downloadJSON()">Download JSON</button>
-        <span style="font-size:.8em;color:#64748b;margin-left:8px">Exports current filters + search results (${filteredData.length} cases)</span>
+        <span style="font-size:.8em;color:#64748b;margin-left:8px" id="exportCount">Exports current filters + search results</span>
       </div>
     </div>
     <div class="table-wrap">
@@ -307,6 +307,7 @@ function applyFilters(){
   currentPage = 1;
   renderTable();
   renderPagination();
+  document.getElementById('exportCount').textContent = 'Exports current filters + search results (' + filteredData.length + ' cases)';
 }
 
 function sortData(){

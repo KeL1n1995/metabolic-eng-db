@@ -301,8 +301,8 @@
     "strain_name": "BDO-producing yeast",
     "wild_type_titer": 0.0,
     "fold_improvement": null,
-    "reference": "Kim et al., Nat Commun, 2017",
-    "doi": "10.1038/s41467-017-00589-w",
+    "reference": "Kim SJ et al., Appl Microbiol Biotechnol, 2017",
+    "doi": "10.1007/s00253-017-8172-1",
     "is_experimental": true,
     "source": "manual_curated"
   },
