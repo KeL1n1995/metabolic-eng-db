@@ -354,10 +354,13 @@ function renderTable(){
     const gi = r.gene_interventions||0;
     const ref = r.reference||r.doi||'-';
     const refShort = ref.length > 30 ? ref.substring(0,30)+'...' : ref;
+    const refLink = r.pmid
+      ? '<a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/'+r.pmid+'/" target="_blank" title="'+ref+'">'+refShort+'</a>'
+      : '<span class="ref-link">'+refShort+'</span>';
     return `<tr onclick="showDetail('${r.pmid||r.case_id||''}')">
       <td>${pn}</td><td>${catTag}</td><td>${org}</td>
       <td>${t}</td><td>${y}</td><td>${gi}</td><td>${src}</td>
-      <td><span class="ref-link" title="${ref}">${refShort}</span></td>
+      <td>${refLink}</td>
     </tr>`;
   }).join('');
 }
