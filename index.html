@@ -352,23 +352,17 @@ function renderTable(){
     const pn = r.product_name||'<i style="color:#94a3b8">unknown</i>';
     const org = r.host_organism||'<i style="color:#94a3b8">unknown</i>';
     const gi = r.gene_interventions||0;
-    const pmid = r.pmid||'';
     const pmcid = r.pmcid||'';
     const doi = r.doi||'';
     let refHtml = '';
     if(pmcid){
       refHtml = '<a class="ref-link" href="https://pmc.ncbi.nlm.nih.gov/articles/'+pmcid+'/" target="_blank" title="PMC Full Text">'+pmcid+'</a>';
-    }
-    if(pmid){
-      refHtml += (refHtml?' ':'')+'<a class="ref-link" href="https://pubmed.ncbi.nlm.nih.gov/'+pmid+'/" target="_blank" title="PubMed Abstract">PMID:'+pmid+'</a>';
-    }
-    if(doi){
-      refHtml += (refHtml?' ':'')+'<a class="ref-link" href="https://doi.org/'+doi+'" target="_blank" title="DOI Link">DOI</a>';
-    }
-    if(!refHtml){
+    } else if(doi){
+      refHtml = '<a class="ref-link" href="https://doi.org/'+doi+'" target="_blank" title="DOI Link">'+doi+'</a>';
+    } else {
       refHtml = '<span class="ref-link">-</span>';
     }
-    return `<tr onclick="showDetail('${pmid||r.case_id||''}')">
+    return `<tr onclick="showDetail('${r.pmid||r.case_id||''}')">
       <td>${pn}</td><td>${catTag}</td><td>${org}</td>
       <td>${t}</td><td>${y}</td><td>${gi}</td><td>${src}</td>
       <td>${refHtml}</td>
@@ -434,10 +428,9 @@ function showDetail(id){
       <div class="field"><div class="flabel">Total Gene Interventions</div><div class="fval">${r.gene_interventions||0}</div></div>
       ${koHtml}${oeHtml}${hetHtml}
       <div class="field"><div class="flabel">Reference</div><div class="fval">
-        ${r.pmcid?'<a href="https://pmc.ncbi.nlm.nih.gov/articles/'+r.pmcid+'/" target="_blank">'+r.pmcid+' (PMC)</a>':''}
-        ${r.pmid?'<a href="https://pubmed.ncbi.nlm.nih.gov/'+r.pmid+'/" target="_blank">'+r.pmid+' (PubMed)</a>':''}
-        ${r.doi?'<a href="https://doi.org/'+r.doi+'" target="_blank">'+r.doi+' (DOI)</a>':''}
-        ${!r.pmcid&&!r.pmid&&!r.doi?(r.reference||'-'):''}
+        ${r.pmcid?'<a href="https://pmc.ncbi.nlm.nih.gov/articles/'+r.pmcid+'/" target="_blank">'+r.pmcid+'</a>':''}
+        ${!r.pmcid&&r.doi?'<a href="https://doi.org/'+r.doi+'" target="_blank">'+r.doi+'</a>':''}
+        ${!r.pmcid&&!r.doi?(r.reference||'-'):''}
       </div></div>
       <div class="field"><div class="flabel">Source</div><div class="fval">${r.source||'auto_extracted'}</div></div>
     </div>`;
