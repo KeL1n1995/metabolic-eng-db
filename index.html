@@ -320,6 +320,14 @@ function setSort(key){
   applyFilters();
 }
 
+function fmtNum(v){
+  if(v>=100) return v.toFixed(1);
+  if(v>=10) return v.toFixed(2);
+  if(v>=1) return v.toFixed(3);
+  if(v>=0.01) return v.toFixed(4);
+  return v.toFixed(5);
+}
+
 function renderTable(){
   const tbody = document.querySelector('#dataTable tbody');
   const start = (currentPage-1)*PAGE_SIZE;
@@ -336,8 +344,8 @@ function renderTable(){
     return;
   }
   tbody.innerHTML = page.map(r=>{
-    const t = r.titer_gL!=null ? r.titer_gL.toFixed(2) : '-';
-    const y = r.yield_gg!=null ? r.yield_gg.toFixed(4) : '-';
+    const t = r.titer_gL!=null ? fmtNum(r.titer_gL) : '-';
+    const y = r.yield_gg!=null ? fmtNum(r.yield_gg) : '-';
     const cat = r.product_category||'other';
     const catTag = `<span class="tag tag-${cat}">${cat}</span>`;
     const src = r.source==='manual_curated'?'✏️ Manual':'🤖 Extracted';
@@ -403,9 +411,9 @@ function showDetail(id){
       <div class="field"><div class="flabel">Product</div><div class="fval"><span class="tag tag-${cat}">${r.product_name||'Unknown'}</span></div></div>
       <div class="field"><div class="flabel">Organism</div><div class="fval">${r.host_organism||'Unknown'}</div></div>
       <div class="field"><div class="flabel">Strain</div><div class="fval">${r.strain_name||'-'}</div></div>
-      <div class="field"><div class="flabel">Titer</div><div class="fval">${r.titer_gL!=null?r.titer_gL.toFixed(2)+' g/L':'-'}</div></div>
-      <div class="field"><div class="flabel">Yield</div><div class="fval">${r.yield_gg!=null?r.yield_gg.toFixed(4)+' g/g':'-'}</div></div>
-      <div class="field"><div class="flabel">Productivity</div><div class="fval">${r.productivity_gLh!=null?r.productivity_gLh.toFixed(4)+' g/L/h':'-'}</div></div>
+      <div class="field"><div class="flabel">Titer</div><div class="fval">${r.titer_gL!=null?fmtNum(r.titer_gL)+' g/L':'-'}</div></div>
+      <div class="field"><div class="flabel">Yield</div><div class="fval">${r.yield_gg!=null?fmtNum(r.yield_gg)+' g/g':'-'}</div></div>
+      <div class="field"><div class="flabel">Productivity</div><div class="fval">${r.productivity_gLh!=null?fmtNum(r.productivity_gLh)+' g/L/h':'-'}</div></div>
       <div class="field"><div class="flabel">Pathway</div><div class="fval">${r.pathway_name||'-'}</div></div>
       <div class="field"><div class="flabel">Substrate</div><div class="fval">${r.substrate||'-'}</div></div>
       <div class="field"><div class="flabel">Culture Mode</div><div class="fval">${r.culture_mode||'-'}</div></div>
