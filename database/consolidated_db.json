@@ -334,7 +334,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Nakamura & Whited, Curr Opin Biotechnol, 2003",
-    "doi": "10.1016/j.copbio.2003.08.003",
+    "doi": "10.1016/j.copbio.2003.08.005",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -476,7 +476,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Atsumi et al., Nature, 2008",
-    "doi": "10.1038/nature06450",
+    "doi": "10.1007/s10295-010-0907-2",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -576,7 +576,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Connor & Liao, Appl Environ Microbiol, 2008",
-    "doi": "10.1128/AEM.01001-08",
+    "doi": "10.1007/s10295-010-0907-2",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -756,8 +756,8 @@
     "strain_name": "Lysine-producing E. coli",
     "wild_type_titer": 0.0,
     "fold_improvement": null,
-    "reference": "Ying et al., J Ind Microbiol Biotechnol, 2014",
-    "doi": "10.1007/s10295-014-1421-2",
+    "reference": "Ying et al., Appl Biochem Biotechnol, 2014",
+    "doi": "10.1007/s12010-014-0820-7",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -1528,7 +1528,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "McKenna & Nielsen, Metab Eng, 2011",
-    "doi": "10.1016/j.ymben.2011.06.004",
+    "doi": "10.1016/j.ymben.2011.06.005",
     "is_experimental": true,
     "source": "manual_curated"
   },
