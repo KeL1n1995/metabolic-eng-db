@@ -1307,7 +1307,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Shi et al., J Ind Microbiol Biotechnol, 2013",
-    "doi": "10.1007/s10295-013-1327-2",
+    "doi": "10.1007/s10295-013-1316-0",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -1565,7 +1565,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Kunjapur et al., J Am Chem Soc, 2014",
-    "doi": "10.1021/ja505853f",
+    "doi": "10.1021/ja506664a",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2156,7 +2156,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Niu et al., Biotechnol Prog, 2002",
-    "doi": "10.1021/bp010182x",
+    "doi": "10.1021/bp010179x",
     "is_experimental": true,
     "source": "manual_curated"
   },
@@ -2321,7 +2321,7 @@
     "wild_type_titer": 0.0,
     "fold_improvement": null,
     "reference": "Chandran et al., Biotechnol Prog, 2003",
-    "doi": "10.1021/bp034028q",
+    "doi": "10.1021/bp025769p",
     "is_experimental": true,
     "source": "manual_curated"
   },
