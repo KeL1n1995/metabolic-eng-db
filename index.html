@@ -105,6 +105,8 @@ tr:hover{background:#f8faff;cursor:pointer}
 .dl-btn.primary:hover{background:#1a5bb5}
 
 .zero{text-align:center;padding:40px;color:#94a3b8}
+.table-note{padding:12px 16px;margin-top:8px;font-size:.8em;color:#64748b;line-height:1.6;background:#f8fafc;border-radius:6px;border-left:3px solid #d1d5db}
+.table-note b{color:#475569}
 .ref-link{color:var(--primary);text-decoration:none;font-size:.8em;max-width:120px;display:inline-block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ref-link:hover{text-decoration:underline}
 </style>
@@ -178,6 +180,12 @@ tr:hover{background:#f8faff;cursor:pointer}
       </table>
     </div>
     <div class="pagination" id="pagination"></div>
+    <div class="table-note">
+      <strong>Note:</strong> All titer values are in g/L, yield in g/g substrate.
+      <b>Manual</b> records (112 cases) are curated from literature with verified values.
+      <b>Extracted</b> records (525 cases) are auto-extracted from 705 PubMed/PMC abstracts via LLM.
+      Click any row for details. Reference links open the original paper.
+    </div>
   </div>
 
   <!-- TAB: Charts -->
