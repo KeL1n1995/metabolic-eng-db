@@ -3876,7 +3876,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 21131518",
+    "reference": "PMID: 21131518 / PMCID: PMC3028732",
     "gene_interventions": 5
   },
   {
@@ -3903,7 +3903,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 20935122",
+    "reference": "PMID: 20935122 / PMCID: PMC3008247",
     "gene_interventions": 4
   },
   {
@@ -3924,7 +3924,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 20643967",
+    "reference": "PMID: 20643967 / PMCID: PMC2922259",
     "gene_interventions": 0
   },
   {
@@ -3948,7 +3948,7 @@
     "strain_name": "N44-1 mgdH::kan, N44-1 DeltamgdH sgdH::kan",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 20453146",
+    "reference": "PMID: 20453146 / PMCID: PMC2897456",
     "gene_interventions": 2
   },
   {
@@ -3975,7 +3975,7 @@
     "strain_name": "M. extorquens ATCC 55366",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 20846434",
+    "reference": "PMID: 20846434 / PMCID: PMC2954876",
     "gene_interventions": 4
   },
   {
@@ -4001,7 +4001,7 @@
     "strain_name": "QZ2, YK167, QZ3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 20118372",
+    "reference": "PMID: 20118372 / PMCID: PMC2849250",
     "gene_interventions": 3
   },
   {
@@ -4029,7 +4029,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 21337322",
+    "reference": "PMID: 21337322 / PMCID: PMC3076518",
     "gene_interventions": 4
   },
   {
@@ -4050,7 +4050,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 21948837",
+    "reference": "PMID: 21948837 / PMCID: PMC3208990",
     "gene_interventions": 0
   },
   {
@@ -4081,7 +4081,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22002070",
+    "reference": "PMID: 22002070 / PMCID: PMC3275745",
     "gene_interventions": 7
   },
   {
@@ -4108,7 +4108,7 @@
     "strain_name": "P. putida KT24C1 pVLT31_rhlAB",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 21999513",
+    "reference": "PMID: 21999513 / PMCID: PMC3258213",
     "gene_interventions": 3
   },
   {
@@ -4136,7 +4136,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22136195",
+    "reference": "PMID: 22136195 / PMCID: PMC3239331",
     "gene_interventions": 4
   },
   {
@@ -4160,7 +4160,7 @@
     "strain_name": "Δldh Δpta mutant",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 21965408",
+    "reference": "PMID: 21965408 / PMCID: PMC3233045",
     "gene_interventions": 2
   },
   {
@@ -4191,7 +4191,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 21910908",
+    "reference": "PMID: 21910908 / PMCID: PMC3182895",
     "gene_interventions": 7
   },
   {
@@ -4212,7 +4212,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 21610729",
+    "reference": "PMID: 21610729 / PMCID: PMC3112539",
     "gene_interventions": 0
   },
   {
@@ -4235,7 +4235,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23997342",
+    "reference": "PMID: 23997342 / PMCID: PMC3460132",
     "gene_interventions": 1
   },
   {
@@ -4259,7 +4259,7 @@
     "strain_name": "RSAB",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23272948",
+    "reference": "PMID: 23272948 / PMCID: PMC3551732",
     "gene_interventions": 2
   },
   {
@@ -4282,7 +4282,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23092390",
+    "reference": "PMID: 23092390 / PMCID: PMC3538647",
     "gene_interventions": 1
   },
   {
@@ -4307,7 +4307,7 @@
     "strain_name": "ZJGSU3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23111116",
+    "reference": "PMID: 23111116 / PMCID: PMC3533888",
     "gene_interventions": 2
   },
   {
@@ -4328,7 +4328,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22938570",
+    "reference": "PMID: 22938570 / PMCID: PMC3527295",
     "gene_interventions": 0
   },
   {
@@ -4361,7 +4361,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23009357",
+    "reference": "PMID: 23009357 / PMCID: PMC3519744",
     "gene_interventions": 10
   },
   {
@@ -4391,7 +4391,7 @@
     "strain_name": "BOL-3/pAN6-gap",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22389371",
+    "reference": "PMID: 22389371 / PMCID: PMC3346441",
     "gene_interventions": 6
   },
   {
@@ -4416,7 +4416,7 @@
     "strain_name": "E. coli JM109(DE3)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22545760",
+    "reference": "PMID: 22545760 / PMCID: PMC3442965",
     "gene_interventions": 2
   },
   {
@@ -4446,7 +4446,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22731523",
+    "reference": "PMID: 22731523 / PMCID: PMC3439341",
     "gene_interventions": 8
   },
   {
@@ -4472,7 +4472,7 @@
     "strain_name": "E. coli strain (pACY-'tesA-ΔfadL)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22471973",
+    "reference": "PMID: 22471973 / PMCID: PMC3428649",
     "gene_interventions": 3
   },
   {
@@ -4499,7 +4499,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24228689",
+    "reference": "PMID: 24228689 / PMCID: PMC4225761",
     "gene_interventions": 3
   },
   {
@@ -4524,7 +4524,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24141053",
+    "reference": "PMID: 24141053 / PMCID: PMC3866921",
     "gene_interventions": 3
   },
   {
@@ -4547,7 +4547,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24124471",
+    "reference": "PMID: 24124471 / PMCID: PMC3790805",
     "gene_interventions": 1
   },
   {
@@ -4576,7 +4576,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23898325",
+    "reference": "PMID: 23898325 / PMCID: PMC3724057",
     "gene_interventions": 6
   },
   {
@@ -4606,7 +4606,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23861757",
+    "reference": "PMID: 23861757 / PMCID: PMC3702539",
     "gene_interventions": 6
   },
   {
@@ -4629,7 +4629,7 @@
     "strain_name": "EcK4r3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23659469",
+    "reference": "PMID: 23659469 / PMCID: PMC3673904",
     "gene_interventions": 1
   },
   {
@@ -4659,7 +4659,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23618128",
+    "reference": "PMID: 23618128 / PMCID: PMC3654967",
     "gene_interventions": 6
   },
   {
@@ -4684,7 +4684,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23349810",
+    "reference": "PMID: 23349810 / PMCID: PMC3549990",
     "gene_interventions": 3
   },
   {
@@ -4708,7 +4708,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26054626",
+    "reference": "PMID: 26054626 / PMCID: PMC4884031",
     "gene_interventions": 2
   },
   {
@@ -4731,7 +4731,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24973076",
+    "reference": "PMID: 24973076 / PMCID: PMC4136093",
     "gene_interventions": 1
   },
   {
@@ -4759,7 +4759,7 @@
     "strain_name": "YJM49",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25403509",
+    "reference": "PMID: 25403509 / PMCID: PMC4239400",
     "gene_interventions": 5
   },
   {
@@ -4793,7 +4793,7 @@
     "strain_name": "RF05S-M40",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25027702",
+    "reference": "PMID: 25027702 / PMCID: PMC4223517",
     "gene_interventions": 10
   },
   {
@@ -4822,7 +4822,7 @@
     "strain_name": "S. spinosa MUV",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25256218",
+    "reference": "PMID: 25256218 / PMCID: PMC4213763",
     "gene_interventions": 6
   },
   {
@@ -4848,7 +4848,7 @@
     "strain_name": "W3110 trpD9923",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25281236",
+    "reference": "PMID: 25281236 / PMCID: PMC4190458",
     "gene_interventions": 3
   },
   {
@@ -4869,7 +4869,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25049420",
+    "reference": "PMID: 25049420 / PMCID: PMC4128127",
     "gene_interventions": 0
   },
   {
@@ -4897,7 +4897,7 @@
     "strain_name": "BL21ΔfadD/pE-AtFatAssi2&pA-acc",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24716602",
+    "reference": "PMID: 24716602 / PMCID: PMC4021618",
     "gene_interventions": 4
   },
   {
@@ -4932,7 +4932,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24618091",
+    "reference": "PMID: 24618091 / PMCID: PMC3995654",
     "gene_interventions": 12
   },
   {
@@ -4959,7 +4959,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24565055",
+    "reference": "PMID: 24565055 / PMCID: PMC3937522",
     "gene_interventions": 4
   },
   {
@@ -4985,7 +4985,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29468109",
+    "reference": "PMID: 29468109 / PMCID: PMC5779725",
     "gene_interventions": 3
   },
   {
@@ -5011,7 +5011,7 @@
     "strain_name": "TB17 (pBHR68)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26589676",
+    "reference": "PMID: 26589676 / PMCID: PMC4654888",
     "gene_interventions": 3
   },
   {
@@ -5044,7 +5044,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26543501",
+    "reference": "PMID: 26543501 / PMCID: PMC4634726",
     "gene_interventions": 9
   },
   {
@@ -5069,7 +5069,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26465746",
+    "reference": "PMID: 26465746 / PMCID: PMC4605612",
     "gene_interventions": 2
   },
   {
@@ -5094,7 +5094,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26376732",
+    "reference": "PMID: 26376732 / PMCID: PMC4574094",
     "gene_interventions": 3
   },
   {
@@ -5118,7 +5118,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26347861",
+    "reference": "PMID: 26347861 / PMCID: PMC4542537",
     "gene_interventions": 2
   },
   {
@@ -5146,7 +5146,7 @@
     "strain_name": "AFY, AFYL",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26312069",
+    "reference": "PMID: 26312069 / PMCID: PMC4549875",
     "gene_interventions": 4
   },
   {
@@ -5173,7 +5173,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26236395",
+    "reference": "PMID: 26236395 / PMCID: PMC4521459",
     "gene_interventions": 4
   },
   {
@@ -5198,7 +5198,7 @@
     "strain_name": "E. coli BL21(DE3)(pLysS)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26215086",
+    "reference": "PMID: 26215086 / PMCID: PMC4517350",
     "gene_interventions": 2
   },
   {
@@ -5219,7 +5219,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26111796",
+    "reference": "PMID: 26111796 / PMCID: PMC4500268",
     "gene_interventions": 0
   },
   {
@@ -5248,7 +5248,7 @@
     "strain_name": "NA6",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25919117",
+    "reference": "PMID: 25919117 / PMCID: PMC4495370",
     "gene_interventions": 5
   },
   {
@@ -5285,7 +5285,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26148515",
+    "reference": "PMID: 26148515 / PMCID: PMC4491880",
     "gene_interventions": 14
   },
   {
@@ -5315,7 +5315,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26110019",
+    "reference": "PMID: 26110019 / PMCID: PMC4478622",
     "gene_interventions": 6
   },
   {
@@ -5342,7 +5342,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26052683",
+    "reference": "PMID: 26052683 / PMCID: PMC4459108",
     "gene_interventions": 4
   },
   {
@@ -5371,7 +5371,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25592545",
+    "reference": "PMID: 25592545 / PMCID: PMC4305220",
     "gene_interventions": 5
   },
   {
@@ -5399,7 +5399,7 @@
     "strain_name": "CMEV-7",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27736790",
+    "reference": "PMID: 27736790 / PMCID: PMC5118928",
     "gene_interventions": 5
   },
   {
@@ -5422,7 +5422,7 @@
     "strain_name": "AT-ES04PS-3007",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27401975",
+    "reference": "PMID: 27401975 / PMCID: PMC5007771",
     "gene_interventions": 1
   },
   {
@@ -5448,7 +5448,7 @@
     "strain_name": "MG15",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27942437",
+    "reference": "PMID: 27942437 / PMCID: PMC5124605",
     "gene_interventions": 3
   },
   {
@@ -5474,7 +5474,7 @@
     "strain_name": "Po1f-LN-051",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27777617",
+    "reference": "PMID: 27777617 / PMCID: PMC5057495",
     "gene_interventions": 3
   },
   {
@@ -5503,7 +5503,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27717386",
+    "reference": "PMID: 27717386 / PMCID: PMC5054628",
     "gene_interventions": 5
   },
   {
@@ -5526,7 +5526,7 @@
     "strain_name": "MBE producer E. coli strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27757170",
+    "reference": "PMID: 27757170 / PMCID: PMC5064953",
     "gene_interventions": 1
   },
   {
@@ -5547,7 +5547,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26951651",
+    "reference": "PMID: 26951651 / PMCID: PMC4812725",
     "gene_interventions": 0
   },
   {
@@ -5574,7 +5574,7 @@
     "strain_name": "Corynebacterium glutamicum LYS-12",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27618862",
+    "reference": "PMID: 27618862 / PMCID: PMC5020477",
     "gene_interventions": 4
   },
   {
@@ -5597,7 +5597,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27586788",
+    "reference": "PMID: 27586788 / PMCID: PMC5009306",
     "gene_interventions": 1
   },
   {
@@ -5622,7 +5622,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27594916",
+    "reference": "PMID: 27594916 / PMCID: PMC5010730",
     "gene_interventions": 3
   },
   {
@@ -5647,7 +5647,7 @@
     "strain_name": "C. glutamicum 21850 (pEC-C-vio1)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27557730",
+    "reference": "PMID: 27557730 / PMCID: PMC4997675",
     "gene_interventions": 2
   },
   {
@@ -5677,7 +5677,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27491546",
+    "reference": "PMID: 27491546 / PMCID: PMC4973555",
     "gene_interventions": 6
   },
   {
@@ -5701,7 +5701,7 @@
     "strain_name": "WX-02ΔgdhΔacoR",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27257436",
+    "reference": "PMID: 27257436 / PMCID: PMC4890260",
     "gene_interventions": 2
   },
   {
@@ -5722,7 +5722,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26829286",
+    "reference": "PMID: 26829286 / PMCID: PMC4877668",
     "gene_interventions": 0
   },
   {
@@ -5756,7 +5756,7 @@
     "strain_name": "engineered strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27161023",
+    "reference": "PMID: 27161023 / PMCID: PMC4861978",
     "gene_interventions": 11
   },
   {
@@ -5779,7 +5779,7 @@
     "strain_name": "G. oxydans ZJU3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27189063",
+    "reference": "PMID: 27189063 / PMCID: PMC4869267",
     "gene_interventions": 1
   },
   {
@@ -5808,7 +5808,7 @@
     "strain_name": "YJM67",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27149950",
+    "reference": "PMID: 27149950 / PMCID: PMC4857421",
     "gene_interventions": 6
   },
   {
@@ -5839,7 +5839,7 @@
     "strain_name": "BSF9",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27099629",
+    "reference": "PMID: 27099629 / PMCID: PMC4837526",
     "gene_interventions": 7
   },
   {
@@ -5867,7 +5867,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26980206",
+    "reference": "PMID: 26980206 / PMCID: PMC4791802",
     "gene_interventions": 5
   },
   {
@@ -5895,7 +5895,7 @@
     "strain_name": "BL21ΔfadD/pE-A1'tesA&pA-acc",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26956722",
+    "reference": "PMID: 26956722 / PMCID: PMC4782510",
     "gene_interventions": 4
   },
   {
@@ -5924,7 +5924,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26846670",
+    "reference": "PMID: 26846670 / PMCID: PMC4743118",
     "gene_interventions": 6
   },
   {
@@ -5949,7 +5949,7 @@
     "strain_name": "XF3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26830023",
+    "reference": "PMID: 26830023 / PMCID: PMC4736120",
     "gene_interventions": 3
   },
   {
@@ -5978,7 +5978,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26785776",
+    "reference": "PMID: 26785776 / PMCID: PMC4719340",
     "gene_interventions": 6
   },
   {
@@ -6003,7 +6003,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32624852",
+    "reference": "PMID: 32624852 / PMCID: PMC6999422",
     "gene_interventions": 2
   },
   {
@@ -6033,7 +6033,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29188185",
+    "reference": "PMID: 29188185 / PMCID: PMC5699526",
     "gene_interventions": 6
   },
   {
@@ -6054,7 +6054,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29074856",
+    "reference": "PMID: 29074856 / PMCID: PMC5658364",
     "gene_interventions": 0
   },
   {
@@ -6079,7 +6079,7 @@
     "strain_name": "ΔPIIΔpapR3/PI",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29062970",
+    "reference": "PMID: 29062970 / PMCID: PMC5636943",
     "gene_interventions": 3
   },
   {
@@ -6100,7 +6100,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28191902",
+    "reference": "PMID: 28191902 / PMCID: PMC5340623",
     "gene_interventions": 0
   },
   {
@@ -6131,7 +6131,7 @@
     "strain_name": "Escherichia coli K-12 MG1655 strain with reduced aromatic aldehyde reduction (RARE)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28549374",
+    "reference": "PMID: 28549374 / PMCID: PMC5445031",
     "gene_interventions": 7
   },
   {
@@ -6152,7 +6152,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28588129",
+    "reference": "PMID: 28588129 / PMCID: PMC5461408",
     "gene_interventions": 0
   },
   {
@@ -6177,7 +6177,7 @@
     "strain_name": "T110(pbba-Sbm)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28407739",
+    "reference": "PMID: 28407739 / PMCID: PMC5391575",
     "gene_interventions": 2
   },
   {
@@ -6210,7 +6210,7 @@
     "strain_name": "E. coli strain engineered for production of P3G",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28095853",
+    "reference": "PMID: 28095853 / PMCID: PMC5240198",
     "gene_interventions": 9
   },
   {
@@ -6238,7 +6238,7 @@
     "strain_name": "AUX5",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32624951",
+    "reference": "PMID: 32624951 / PMCID: PMC6999530",
     "gene_interventions": 5
   },
   {
@@ -6261,7 +6261,7 @@
     "strain_name": "CO-9",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29478233",
+    "reference": "PMID: 29478233 / PMCID: PMC6890880",
     "gene_interventions": 1
   },
   {
@@ -6291,7 +6291,7 @@
     "strain_name": "E. coli ∆JIB* Trc metL/pTrc-metA fbr-Trc-thrA fbr-yjeH",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30002999",
+    "reference": "PMID: 30002999 / PMCID: PMC6037649",
     "gene_interventions": 7
   },
   {
@@ -6315,7 +6315,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29807110",
+    "reference": "PMID: 29807110 / PMCID: PMC6072553",
     "gene_interventions": 2
   },
   {
@@ -6342,7 +6342,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31168294",
+    "reference": "PMID: 31168294 / PMCID: PMC6546598",
     "gene_interventions": 4
   },
   {
@@ -6363,7 +6363,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30591904",
+    "reference": "PMID: 30591904 / PMCID: PMC6304458",
     "gene_interventions": 0
   },
   {
@@ -6386,7 +6386,7 @@
     "strain_name": "recombinant E. coli strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30464241",
+    "reference": "PMID: 30464241 / PMCID: PMC6249242",
     "gene_interventions": 1
   },
   {
@@ -6410,7 +6410,7 @@
     "strain_name": "MG02",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30445960",
+    "reference": "PMID: 30445960 / PMCID: PMC6240254",
     "gene_interventions": 2
   },
   {
@@ -6441,7 +6441,7 @@
     "strain_name": "E. coli BL21(DE3)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30455734",
+    "reference": "PMID: 30455734 / PMCID: PMC6223000",
     "gene_interventions": 8
   },
   {
@@ -6475,7 +6475,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30425699",
+    "reference": "PMID: 30425699 / PMCID: PMC6218589",
     "gene_interventions": 11
   },
   {
@@ -6496,7 +6496,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30361526",
+    "reference": "PMID: 30361526 / PMCID: PMC6202386",
     "gene_interventions": 0
   },
   {
@@ -6523,7 +6523,7 @@
     "strain_name": "BSDOI-15",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30319595",
+    "reference": "PMID: 30319595 / PMCID: PMC6170601",
     "gene_interventions": 4
   },
   {
@@ -6550,7 +6550,7 @@
     "strain_name": "C. glutamicum ATCC 13032",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30217197",
+    "reference": "PMID: 30217197 / PMCID: PMC6138892",
     "gene_interventions": 4
   },
   {
@@ -6575,7 +6575,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30200978",
+    "reference": "PMID: 30200978 / PMCID: PMC6130074",
     "gene_interventions": 2
   },
   {
@@ -6605,7 +6605,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30159030",
+    "reference": "PMID: 30159030 / PMCID: PMC6106823",
     "gene_interventions": 6
   },
   {
@@ -6628,7 +6628,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29440400",
+    "reference": "PMID: 29440400 / PMCID: PMC5834725",
     "gene_interventions": 1
   },
   {
@@ -6656,7 +6656,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30061932",
+    "reference": "PMID: 30061932 / PMCID: PMC6058358",
     "gene_interventions": 5
   },
   {
@@ -6681,7 +6681,7 @@
     "strain_name": "C. glutamicum MA-2",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30029656",
+    "reference": "PMID: 30029656 / PMCID: PMC6054733",
     "gene_interventions": 2
   },
   {
@@ -6716,7 +6716,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30026807",
+    "reference": "PMID: 30026807 / PMCID: PMC6047132",
     "gene_interventions": 11
   },
   {
@@ -6745,7 +6745,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29970091",
+    "reference": "PMID: 29970091 / PMCID: PMC6029019",
     "gene_interventions": 7
   },
   {
@@ -6771,7 +6771,7 @@
     "strain_name": "SO1",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29898721",
+    "reference": "PMID: 29898721 / PMCID: PMC6001011",
     "gene_interventions": 3
   },
   {
@@ -6804,7 +6804,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29896445",
+    "reference": "PMID: 29896445 / PMCID: PMC5994799",
     "gene_interventions": 10
   },
   {
@@ -6834,7 +6834,7 @@
     "strain_name": "S. cerevisiae Δfas1 Δfas2 Δfaa2 mutant",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29881455",
+    "reference": "PMID: 29881455 / PMCID: PMC5984327",
     "gene_interventions": 6
   },
   {
@@ -6862,7 +6862,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29729665",
+    "reference": "PMID: 29729665 / PMCID: PMC5935971",
     "gene_interventions": 5
   },
   {
@@ -6893,7 +6893,7 @@
     "strain_name": "Q2742",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29592804",
+    "reference": "PMID: 29592804 / PMCID: PMC5874992",
     "gene_interventions": 7
   },
   {
@@ -6922,7 +6922,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29467747",
+    "reference": "PMID: 29467747 / PMCID: PMC5808347",
     "gene_interventions": 5
   },
   {
@@ -6948,7 +6948,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29387172",
+    "reference": "PMID: 29387172 / PMCID: PMC5776775",
     "gene_interventions": 3
   },
   {
@@ -6974,7 +6974,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29321810",
+    "reference": "PMID: 29321810 / PMCID: PMC5757298",
     "gene_interventions": 3
   },
   {
@@ -7004,7 +7004,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31468725",
+    "reference": "PMID: 31468725 / PMCID: PMC6922519",
     "gene_interventions": 7
   },
   {
@@ -7027,7 +7027,7 @@
     "strain_name": "BMD10",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31709010",
+    "reference": "PMID: 31709010 / PMCID: PMC6833136",
     "gene_interventions": 1
   },
   {
@@ -7048,7 +7048,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31672987",
+    "reference": "PMID: 31672987 / PMCID: PMC6823513",
     "gene_interventions": 0
   },
   {
@@ -7080,7 +7080,7 @@
     "strain_name": "LCB08",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31547812",
+    "reference": "PMID: 31547812 / PMCID: PMC6757357",
     "gene_interventions": 8
   },
   {
@@ -7109,7 +7109,7 @@
     "strain_name": "HSAM3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31516550",
+    "reference": "PMID: 31516550 / PMCID: PMC6732833",
     "gene_interventions": 5
   },
   {
@@ -7134,7 +7134,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31451111",
+    "reference": "PMID: 31451111 / PMCID: PMC6709556",
     "gene_interventions": 2
   },
   {
@@ -7161,7 +7161,7 @@
     "strain_name": "Y-28",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31460414",
+    "reference": "PMID: 31460414 / PMCID: PMC6682025",
     "gene_interventions": 4
   },
   {
@@ -7187,7 +7187,7 @@
     "strain_name": "B. megaterium MS941",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31405374",
+    "reference": "PMID: 31405374 / PMCID: PMC6691538",
     "gene_interventions": 3
   },
   {
@@ -7215,7 +7215,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31367231",
+    "reference": "PMID: 31367231 / PMCID: PMC6652007",
     "gene_interventions": 6
   },
   {
@@ -7240,7 +7240,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31238595",
+    "reference": "PMID: 31238595 / PMCID: PMC6627501",
     "gene_interventions": 2
   },
   {
@@ -7271,7 +7271,7 @@
     "strain_name": "CGGN2-GNA1-CgglmS",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31198861",
+    "reference": "PMID: 31198861 / PMCID: PMC6558094",
     "gene_interventions": 7
   },
   {
@@ -7306,7 +7306,7 @@
     "strain_name": "YZFP",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31198860",
+    "reference": "PMID: 31198860 / PMCID: PMC6556621",
     "gene_interventions": 13
   },
   {
@@ -7335,7 +7335,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30980511",
+    "reference": "PMID: 30980511 / PMCID: PMC6559200",
     "gene_interventions": 5
   },
   {
@@ -7368,7 +7368,7 @@
     "strain_name": "Y14",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31103047",
+    "reference": "PMID: 31103047 / PMCID: PMC6525355",
     "gene_interventions": 10
   },
   {
@@ -7392,7 +7392,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31044007",
+    "reference": "PMID: 31044007 / PMCID: PMC6477704",
     "gene_interventions": 2
   },
   {
@@ -7421,7 +7421,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31018856",
+    "reference": "PMID: 31018856 / PMCID: PMC6480505",
     "gene_interventions": 6
   },
   {
@@ -7444,7 +7444,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31015863",
+    "reference": "PMID: 31015863 / PMCID: PMC6469105",
     "gene_interventions": 1
   },
   {
@@ -7465,7 +7465,7 @@
     "strain_name": "C. glutamicum XW6",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31011369",
+    "reference": "PMID: 31011369 / PMCID: PMC6463653",
     "gene_interventions": 0
   },
   {
@@ -7488,7 +7488,7 @@
     "strain_name": "LL3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30971238",
+    "reference": "PMID: 30971238 / PMCID: PMC6457013",
     "gene_interventions": 1
   },
   {
@@ -7514,7 +7514,7 @@
     "strain_name": "BV004",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30976317",
+    "reference": "PMID: 30976317 / PMCID: PMC6441180",
     "gene_interventions": 4
   },
   {
@@ -7546,7 +7546,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30962822",
+    "reference": "PMID: 30962822 / PMCID: PMC6437923",
     "gene_interventions": 8
   },
   {
@@ -7571,7 +7571,7 @@
     "strain_name": "LW393",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30949238",
+    "reference": "PMID: 30949238 / PMCID: PMC6429758",
     "gene_interventions": 3
   },
   {
@@ -7600,7 +7600,7 @@
     "strain_name": "E. coli THR ΔrhtAΔilvIH/Gap-ilvA*-Pbs-leuDH",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30819198",
+    "reference": "PMID: 30819198 / PMCID: PMC6393993",
     "gene_interventions": 5
   },
   {
@@ -7624,7 +7624,7 @@
     "strain_name": "HJ06PN",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30805028",
+    "reference": "PMID: 30805028 / PMCID: PMC6373095",
     "gene_interventions": 2
   },
   {
@@ -7652,7 +7652,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30760790",
+    "reference": "PMID: 30760790 / PMCID: PMC6374457",
     "gene_interventions": 4
   },
   {
@@ -7676,7 +7676,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30671432",
+    "reference": "PMID: 30671432 / PMCID: PMC6331482",
     "gene_interventions": 2
   },
   {
@@ -7702,7 +7702,7 @@
     "strain_name": "engineered baker's yeast Saccharomyces cerevisiae",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32589831",
+    "reference": "PMID: 32589831 / PMCID: PMC8961883",
     "gene_interventions": 3
   },
   {
@@ -7732,7 +7732,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32990403",
+    "reference": "PMID: 32990403 / PMCID: PMC8601180",
     "gene_interventions": 6
   },
   {
@@ -7755,7 +7755,7 @@
     "strain_name": "E. coli K12 MG1655",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32707169",
+    "reference": "PMID: 32707169 / PMCID: PMC7501170",
     "gene_interventions": 1
   },
   {
@@ -7783,7 +7783,7 @@
     "strain_name": "PPP-inactivated platform strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33036990",
+    "reference": "PMID: 33036990 / PMCID: PMC7688235",
     "gene_interventions": 4
   },
   {
@@ -7804,7 +7804,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32954676",
+    "reference": "PMID: 32954676 / PMCID: PMC7888471",
     "gene_interventions": 0
   },
   {
@@ -7829,7 +7829,7 @@
     "strain_name": "PTS + Mev strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33376881",
+    "reference": "PMID: 33376881 / PMCID: PMC7758989",
     "gene_interventions": 2
   },
   {
@@ -7850,7 +7850,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33317614",
+    "reference": "PMID: 33317614 / PMCID: PMC7737366",
     "gene_interventions": 0
   },
   {
@@ -7877,7 +7877,7 @@
     "strain_name": "AY-SB1, AY-SD1B2",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33324376",
+    "reference": "PMID: 33324376 / PMCID: PMC7726194",
     "gene_interventions": 4
   },
   {
@@ -7909,7 +7909,7 @@
     "strain_name": "best optimized strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33243241",
+    "reference": "PMID: 33243241 / PMCID: PMC7690157",
     "gene_interventions": 9
   },
   {
@@ -7932,7 +7932,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33033266",
+    "reference": "PMID: 33033266 / PMCID: PMC7544899",
     "gene_interventions": 1
   },
   {
@@ -7959,7 +7959,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32801175",
+    "reference": "PMID: 32801175 / PMCID: PMC7531971",
     "gene_interventions": 4
   },
   {
@@ -7987,7 +7987,7 @@
     "strain_name": "W4/pHY-yvmA",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32111589",
+    "reference": "PMID: 32111589 / PMCID: PMC7170474",
     "gene_interventions": 5
   },
   {
@@ -8017,7 +8017,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33015020",
+    "reference": "PMID: 33015020 / PMCID: PMC7511668",
     "gene_interventions": 7
   },
   {
@@ -8041,7 +8041,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32445959",
+    "reference": "PMID: 32445959 / PMCID: PMC7510839",
     "gene_interventions": 2
   },
   {
@@ -8066,7 +8066,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32974306",
+    "reference": "PMID: 32974306 / PMCID: PMC7468506",
     "gene_interventions": 2
   },
   {
@@ -8093,7 +8093,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32561581",
+    "reference": "PMID: 32561581 / PMCID: PMC7440791",
     "gene_interventions": 3
   },
   {
@@ -8123,7 +8123,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32849364",
+    "reference": "PMID: 32849364 / PMCID: PMC7418586",
     "gene_interventions": 6
   },
   {
@@ -8154,7 +8154,7 @@
     "strain_name": "E. coli BA063",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32811486",
+    "reference": "PMID: 32811486 / PMCID: PMC7437165",
     "gene_interventions": 7
   },
   {
@@ -8179,7 +8179,7 @@
     "strain_name": "C1*",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32521697",
+    "reference": "PMID: 32521697 / PMCID: PMC7356990",
     "gene_interventions": 2
   },
   {
@@ -8215,7 +8215,7 @@
     "strain_name": "p15/AQ10",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32527330",
+    "reference": "PMID: 32527330 / PMCID: PMC7291740",
     "gene_interventions": 12
   },
   {
@@ -8238,7 +8238,7 @@
     "strain_name": "FH215-HBA",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32487216",
+    "reference": "PMID: 32487216 / PMCID: PMC7268678",
     "gene_interventions": 1
   },
   {
@@ -8271,7 +8271,7 @@
     "strain_name": "R15 (SG104, Δpgi, Δpgm, and RBSL5-zwf)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32448266",
+    "reference": "PMID: 32448266 / PMCID: PMC7247202",
     "gene_interventions": 9
   },
   {
@@ -8296,7 +8296,7 @@
     "strain_name": "SC105",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32478054",
+    "reference": "PMID: 32478054 / PMCID: PMC7240070",
     "gene_interventions": 2
   },
   {
@@ -8321,7 +8321,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32477866",
+    "reference": "PMID: 32477866 / PMCID: PMC7251950",
     "gene_interventions": 2
   },
   {
@@ -8352,7 +8352,7 @@
     "strain_name": "S. elongatus PCC 11801",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32467730",
+    "reference": "PMID: 32467730 / PMCID: PMC7236211",
     "gene_interventions": 8
   },
   {
@@ -8377,7 +8377,7 @@
     "strain_name": "CGR6",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32398078",
+    "reference": "PMID: 32398078 / PMCID: PMC7216327",
     "gene_interventions": 2
   },
   {
@@ -8400,7 +8400,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32296960",
+    "reference": "PMID: 32296960 / PMCID: PMC7158961",
     "gene_interventions": 1
   },
   {
@@ -8432,7 +8432,7 @@
     "strain_name": "DW2-KENPND",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32318565",
+    "reference": "PMID: 32318565 / PMCID: PMC7155746",
     "gene_interventions": 8
   },
   {
@@ -8459,7 +8459,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32208656",
+    "reference": "PMID: 32208656 / PMCID: PMC7168599",
     "gene_interventions": 3
   },
   {
@@ -8483,7 +8483,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32266241",
+    "reference": "PMID: 32266241 / PMCID: PMC7098912",
     "gene_interventions": 2
   },
   {
@@ -8504,7 +8504,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32266230",
+    "reference": "PMID: 32266230 / PMCID: PMC7105576",
     "gene_interventions": 0
   },
   {
@@ -8531,7 +8531,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32258005",
+    "reference": "PMID: 32258005 / PMCID: PMC7090239",
     "gene_interventions": 5
   },
   {
@@ -8555,7 +8555,7 @@
     "strain_name": "B. licheniformis MW3 (ΔbudCΔgdh)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32154242",
+    "reference": "PMID: 32154242 / PMCID: PMC7047894",
     "gene_interventions": 2
   },
   {
@@ -8586,7 +8586,7 @@
     "strain_name": "genome-engineered E. coli strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32013995",
+    "reference": "PMID: 32013995 / PMCID: PMC6998089",
     "gene_interventions": 8
   },
   {
@@ -8623,7 +8623,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32013959",
+    "reference": "PMID: 32013959 / PMCID: PMC6998195",
     "gene_interventions": 13
   },
   {
@@ -8651,7 +8651,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31998408",
+    "reference": "PMID: 31998408 / PMCID: PMC6982386",
     "gene_interventions": 5
   },
   {
@@ -8672,7 +8672,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38650289",
+    "reference": "PMID: 38650289 / PMCID: PMC10992329",
     "gene_interventions": 0
   },
   {
@@ -8695,7 +8695,7 @@
     "strain_name": "M3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38650275",
+    "reference": "PMID: 38650275 / PMCID: PMC10992865",
     "gene_interventions": 1
   },
   {
@@ -8722,7 +8722,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38650269",
+    "reference": "PMID: 38650269 / PMCID: PMC10992962",
     "gene_interventions": 5
   },
   {
@@ -8747,7 +8747,7 @@
     "strain_name": "Bacillus subtilis 168",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34631349",
+    "reference": "PMID: 34631349 / PMCID: PMC8463648",
     "gene_interventions": 3
   },
   {
@@ -8776,7 +8776,7 @@
     "strain_name": "Cg-dR-CLS",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34988066",
+    "reference": "PMID: 34988066 / PMCID: PMC8721151",
     "gene_interventions": 5
   },
   {
@@ -8800,7 +8800,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33837017",
+    "reference": "PMID: 33837017 / PMCID: PMC8174665",
     "gene_interventions": 2
   },
   {
@@ -8825,7 +8825,7 @@
     "strain_name": "Pseudomonas putida KT2440",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34437751",
+    "reference": "PMID: 34437751 / PMCID: PMC8601194",
     "gene_interventions": 2
   },
   {
@@ -8858,7 +8858,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34690947",
+    "reference": "PMID: 34690947 / PMCID: PMC8529107",
     "gene_interventions": 10
   },
   {
@@ -8885,7 +8885,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34649588",
+    "reference": "PMID: 34649588 / PMCID: PMC8518210",
     "gene_interventions": 3
   },
   {
@@ -8915,7 +8915,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34625117",
+    "reference": "PMID: 34625117 / PMCID: PMC8501739",
     "gene_interventions": 6
   },
   {
@@ -8936,7 +8936,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34531512",
+    "reference": "PMID: 34531512 / PMCID: PMC8446080",
     "gene_interventions": 0
   },
   {
@@ -8961,7 +8961,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34584992",
+    "reference": "PMID: 34584992 / PMCID: PMC8446744",
     "gene_interventions": 3
   },
   {
@@ -8991,7 +8991,7 @@
     "strain_name": "EcMEL8",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34454478",
+    "reference": "PMID: 34454478 / PMCID: PMC8403405",
     "gene_interventions": 6
   },
   {
@@ -9016,7 +9016,7 @@
     "strain_name": "Pediococcus acidilactici BD16 (alaD+)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34441741",
+    "reference": "PMID: 34441741 / PMCID: PMC8391875",
     "gene_interventions": 2
   },
   {
@@ -9043,7 +9043,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34367120",
+    "reference": "PMID: 34367120 / PMCID: PMC8334368",
     "gene_interventions": 5
   },
   {
@@ -9066,7 +9066,7 @@
     "strain_name": "PpHP6",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34081409",
+    "reference": "PMID: 34081409 / PMCID: PMC8313290",
     "gene_interventions": 1
   },
   {
@@ -9091,7 +9091,7 @@
     "strain_name": "X33VIIManAK<sup>S199G</sup> ∆rox1::VHb",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33942496",
+    "reference": "PMID: 33942496 / PMCID: PMC8313266",
     "gene_interventions": 2
   },
   {
@@ -9116,7 +9116,7 @@
     "strain_name": "S1",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34268298",
+    "reference": "PMID: 34268298 / PMCID: PMC8275991",
     "gene_interventions": 3
   },
   {
@@ -9147,7 +9147,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34176467",
+    "reference": "PMID: 34176467 / PMCID: PMC8237410",
     "gene_interventions": 8
   },
   {
@@ -9170,7 +9170,7 @@
     "strain_name": "SinR<sup>quad</sup>",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34098969",
+    "reference": "PMID: 34098969 / PMCID: PMC8183045",
     "gene_interventions": 1
   },
   {
@@ -9191,7 +9191,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34044821",
+    "reference": "PMID: 34044821 / PMCID: PMC8157465",
     "gene_interventions": 0
   },
   {
@@ -9220,7 +9220,7 @@
     "strain_name": "YB-392",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33947437",
+    "reference": "PMID: 33947437 / PMCID: PMC8094482",
     "gene_interventions": 5
   },
   {
@@ -9249,7 +9249,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33924554",
+    "reference": "PMID: 33924554 / PMCID: PMC8070496",
     "gene_interventions": 5
   },
   {
@@ -9275,7 +9275,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33859981",
+    "reference": "PMID: 33859981 / PMCID: PMC8042324",
     "gene_interventions": 3
   },
   {
@@ -9298,7 +9298,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33644023",
+    "reference": "PMID: 33644023 / PMCID: PMC7905068",
     "gene_interventions": 1
   },
   {
@@ -9323,7 +9323,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33585425",
+    "reference": "PMID: 33585425 / PMCID: PMC7873477",
     "gene_interventions": 2
   },
   {
@@ -9346,7 +9346,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33536025",
+    "reference": "PMID: 33536025 / PMCID: PMC7860014",
     "gene_interventions": 1
   },
   {
@@ -9375,7 +9375,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33332529",
+    "reference": "PMID: 33332529 / PMCID: PMC7811509",
     "gene_interventions": 6
   },
   {
@@ -9400,7 +9400,7 @@
     "strain_name": "S. cerevisiae CEN.PK2-1D",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33413372",
+    "reference": "PMID: 33413372 / PMCID: PMC7791714",
     "gene_interventions": 2
   },
   {
@@ -9427,7 +9427,7 @@
     "strain_name": "E. coli ATCC 25947 (DE3)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39416442",
+    "reference": "PMID: 39416442 / PMCID: PMC11446382",
     "gene_interventions": 4
   },
   {
@@ -9457,7 +9457,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38817673",
+    "reference": "PMID: 38817673 / PMCID: PMC10989975",
     "gene_interventions": 7
   },
   {
@@ -9482,7 +9482,7 @@
     "strain_name": "geraniol-producing strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36224741",
+    "reference": "PMID: 36224741 / PMCID: PMC10092522",
     "gene_interventions": 2
   },
   {
@@ -9503,7 +9503,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35033655",
+    "reference": "PMID: 35033655 / PMCID: PMC8844098",
     "gene_interventions": 0
   },
   {
@@ -9530,7 +9530,7 @@
     "strain_name": "E. coli BL-CAR470E-DS/A-CS",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36577997",
+    "reference": "PMID: 36577997 / PMCID: PMC9798595",
     "gene_interventions": 4
   },
   {
@@ -9551,7 +9551,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36566177",
+    "reference": "PMID: 36566177 / PMCID: PMC9790127",
     "gene_interventions": 0
   },
   {
@@ -9574,7 +9574,7 @@
     "strain_name": "S.c-NO.2-100",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36354322",
+    "reference": "PMID: 36354322 / PMCID: PMC9769770",
     "gene_interventions": 1
   },
   {
@@ -9603,7 +9603,7 @@
     "strain_name": "C. glutamicum ΔramB Δgdh IDH<sup>R453C</sup> (pEKEx2-malEcad<sub>opt</sub>)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36517879",
+    "reference": "PMID: 36517879 / PMCID: PMC9753420",
     "gene_interventions": 5
   },
   {
@@ -9629,7 +9629,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36503554",
+    "reference": "PMID: 36503554 / PMCID: PMC9743564",
     "gene_interventions": 3
   },
   {
@@ -9650,7 +9650,7 @@
     "strain_name": "EC49 and EM47",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36134689",
+    "reference": "PMID: 36134689 / PMCID: PMC9733645",
     "gene_interventions": 0
   },
   {
@@ -9671,7 +9671,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36438069",
+    "reference": "PMID: 36438069 / PMCID: PMC9672881",
     "gene_interventions": 0
   },
   {
@@ -9695,7 +9695,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36424649",
+    "reference": "PMID: 36424649 / PMCID: PMC9686065",
     "gene_interventions": 2
   },
   {
@@ -9728,7 +9728,7 @@
     "strain_name": "Escherichia coli BL21(DE3)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36070350",
+    "reference": "PMID: 36070350 / PMCID: PMC9618320",
     "gene_interventions": 9
   },
   {
@@ -9749,7 +9749,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36130255",
+    "reference": "PMID: 36130255 / PMCID: PMC9594778",
     "gene_interventions": 0
   },
   {
@@ -9776,7 +9776,7 @@
     "strain_name": "E. coli D5:FYABD-RSA",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36229878",
+    "reference": "PMID: 36229878 / PMCID: PMC9563957",
     "gene_interventions": 3
   },
   {
@@ -9802,7 +9802,7 @@
     "strain_name": "I12-ACL1-ACC1",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35701887",
+    "reference": "PMID: 35701887 / PMCID: PMC9540541",
     "gene_interventions": 3
   },
   {
@@ -9835,7 +9835,7 @@
     "strain_name": "E. coli MG1655 with RARE",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36175923",
+    "reference": "PMID: 36175923 / PMCID: PMC9524069",
     "gene_interventions": 9
   },
   {
@@ -9860,7 +9860,7 @@
     "strain_name": "HTP11",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36153615",
+    "reference": "PMID: 36153615 / PMCID: PMC9509612",
     "gene_interventions": 2
   },
   {
@@ -9883,7 +9883,7 @@
     "strain_name": "14-gene edited Pseudomonas putida KT2440",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36158112",
+    "reference": "PMID: 36158112 / PMCID: PMC9494242",
     "gene_interventions": 1
   },
   {
@@ -9908,7 +9908,7 @@
     "strain_name": "050TY/pCTSDTQ487S-RBS55",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35980178",
+    "reference": "PMID: 35980178 / PMCID: PMC9469723",
     "gene_interventions": 2
   },
   {
@@ -9936,7 +9936,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36085205",
+    "reference": "PMID: 36085205 / PMCID: PMC9463779",
     "gene_interventions": 5
   },
   {
@@ -9959,7 +9959,7 @@
     "strain_name": "EcN11#",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36314756",
+    "reference": "PMID: 36314756 / PMCID: PMC9437556",
     "gene_interventions": 1
   },
   {
@@ -9985,7 +9985,7 @@
     "strain_name": "RS.GAPDH",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36033867",
+    "reference": "PMID: 36033867 / PMCID: PMC9412181",
     "gene_interventions": 4
   },
   {
@@ -10006,7 +10006,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35920322",
+    "reference": "PMID: 35920322 / PMCID: PMC9410911",
     "gene_interventions": 0
   },
   {
@@ -10032,7 +10032,7 @@
     "strain_name": "BSMAY-4-PsrfA",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36002902",
+    "reference": "PMID: 36002902 / PMCID: PMC9400278",
     "gene_interventions": 3
   },
   {
@@ -10053,7 +10053,7 @@
     "strain_name": "metabolically engineered strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36017490",
+    "reference": "PMID: 36017490 / PMCID: PMC9396041",
     "gene_interventions": 0
   },
   {
@@ -10079,7 +10079,7 @@
     "strain_name": "inosine engineered strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35953809",
+    "reference": "PMID: 35953809 / PMCID: PMC9367096",
     "gene_interventions": 3
   },
   {
@@ -10105,7 +10105,7 @@
     "strain_name": "V. natriegensΔfrdAΔldhA-pETRABC",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35903792",
+    "reference": "PMID: 35903792 / PMCID: PMC9315368",
     "gene_interventions": 3
   },
   {
@@ -10135,7 +10135,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35889121",
+    "reference": "PMID: 35889121 / PMCID: PMC9319343",
     "gene_interventions": 6
   },
   {
@@ -10161,7 +10161,7 @@
     "strain_name": "CGK4",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35879766",
+    "reference": "PMID: 35879766 / PMCID: PMC9310479",
     "gene_interventions": 3
   },
   {
@@ -10182,7 +10182,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35865098",
+    "reference": "PMID: 35865098 / PMCID: PMC9293705",
     "gene_interventions": 0
   },
   {
@@ -10209,7 +10209,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35741367",
+    "reference": "PMID: 35741367 / PMCID: PMC9219837",
     "gene_interventions": 4
   },
   {
@@ -10234,7 +10234,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35757793",
+    "reference": "PMID: 35757793 / PMCID: PMC9214239",
     "gene_interventions": 2
   },
   {
@@ -10255,7 +10255,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35756963",
+    "reference": "PMID: 35756963 / PMCID: PMC9184295",
     "gene_interventions": 0
   },
   {
@@ -10282,7 +10282,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35721856",
+    "reference": "PMID: 35721856 / PMCID: PMC9201568",
     "gene_interventions": 4
   },
   {
@@ -10308,7 +10308,7 @@
     "strain_name": "P. pastoris mutant",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35659241",
+    "reference": "PMID: 35659241 / PMCID: PMC9166411",
     "gene_interventions": 3
   },
   {
@@ -10329,7 +10329,7 @@
     "strain_name": "SRP-4",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35630322",
+    "reference": "PMID: 35630322 / PMCID: PMC9143390",
     "gene_interventions": 0
   },
   {
@@ -10360,7 +10360,7 @@
     "strain_name": "LSc81",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35585553",
+    "reference": "PMID: 35585553 / PMCID: PMC9115970",
     "gene_interventions": 7
   },
   {
@@ -10384,7 +10384,7 @@
     "strain_name": "C. ljungdahlii",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35568911",
+    "reference": "PMID: 35568911 / PMCID: PMC9107641",
     "gene_interventions": 2
   },
   {
@@ -10414,7 +10414,7 @@
     "strain_name": "YM6",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35407118",
+    "reference": "PMID: 35407118 / PMCID: PMC8998051",
     "gene_interventions": 6
   },
   {
@@ -10442,7 +10442,7 @@
     "strain_name": "QC13",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35387229",
+    "reference": "PMID: 35387229 / PMCID: PMC8943214",
     "gene_interventions": 5
   },
   {
@@ -10463,7 +10463,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35373168",
+    "reference": "PMID: 35373168 / PMCID: PMC8968663",
     "gene_interventions": 0
   },
   {
@@ -10488,7 +10488,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34919714",
+    "reference": "PMID: 34919714 / PMCID: PMC8896647",
     "gene_interventions": 2
   },
   {
@@ -10513,7 +10513,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35193559",
+    "reference": "PMID: 35193559 / PMCID: PMC8864926",
     "gene_interventions": 2
   },
   {
@@ -10543,7 +10543,7 @@
     "strain_name": "GQ1",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35198543",
+    "reference": "PMID: 35198543 / PMCID: PMC8859104",
     "gene_interventions": 6
   },
   {
@@ -10571,7 +10571,7 @@
     "strain_name": "ET11",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35145959",
+    "reference": "PMID: 35145959 / PMCID: PMC8822159",
     "gene_interventions": 5
   },
   {
@@ -10594,7 +10594,7 @@
     "strain_name": "AGM3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35101042",
+    "reference": "PMID: 35101042 / PMCID: PMC8805389",
     "gene_interventions": 1
   },
   {
@@ -10617,7 +10617,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39628925",
+    "reference": "PMID: 39628925 / PMCID: PMC11610997",
     "gene_interventions": 1
   },
   {
@@ -10641,7 +10641,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39416910",
+    "reference": "PMID: 39416910 / PMCID: PMC11446394",
     "gene_interventions": 2
   },
   {
@@ -10669,7 +10669,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37188286",
+    "reference": "PMID: 37188286 / PMCID: PMC10170018",
     "gene_interventions": 4
   },
   {
@@ -10695,7 +10695,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38647797",
+    "reference": "PMID: 38647797 / PMCID: PMC10992393",
     "gene_interventions": 3
   },
   {
@@ -10716,7 +10716,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38141039",
+    "reference": "PMID: 38141039 / PMCID: PMC10804409",
     "gene_interventions": 0
   },
   {
@@ -10743,7 +10743,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38136003",
+    "reference": "PMID: 38136003 / PMCID: PMC10741089",
     "gene_interventions": 3
   },
   {
@@ -10768,7 +10768,7 @@
     "strain_name": "self-induced Sal system",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38067556",
+    "reference": "PMID: 38067556 / PMCID: PMC10708014",
     "gene_interventions": 2
   },
   {
@@ -10789,7 +10789,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37999222",
+    "reference": "PMID: 37999222 / PMCID: PMC10672836",
     "gene_interventions": 0
   },
   {
@@ -10810,7 +10810,7 @@
     "strain_name": "C2-max",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37891579",
+    "reference": "PMID: 37891579 / PMCID: PMC10604415",
     "gene_interventions": 0
   },
   {
@@ -10840,7 +10840,7 @@
     "strain_name": "P8S10",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37865803",
+    "reference": "PMID: 37865803 / PMCID: PMC10589968",
     "gene_interventions": 6
   },
   {
@@ -10865,7 +10865,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37810737",
+    "reference": "PMID: 37810737 / PMCID: PMC10552469",
     "gene_interventions": 2
   },
   {
@@ -10886,7 +10886,7 @@
     "strain_name": "LEU27",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37775757",
+    "reference": "PMID: 37775757 / PMCID: PMC10541719",
     "gene_interventions": 0
   },
   {
@@ -10911,7 +10911,7 @@
     "strain_name": "AK17_M6",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37697400",
+    "reference": "PMID: 37697400 / PMCID: PMC10496261",
     "gene_interventions": 3
   },
   {
@@ -10939,7 +10939,7 @@
     "strain_name": "HZ-S2",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37692204",
+    "reference": "PMID: 37692204 / PMCID: PMC10485785",
     "gene_interventions": 5
   },
   {
@@ -10962,7 +10962,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37672573",
+    "reference": "PMID: 37672573 / PMCID: PMC10482344",
     "gene_interventions": 1
   },
   {
@@ -10989,7 +10989,7 @@
     "strain_name": "PYR32",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37667234",
+    "reference": "PMID: 37667234 / PMCID: PMC10476420",
     "gene_interventions": 4
   },
   {
@@ -11014,7 +11014,7 @@
     "strain_name": "Streptomyces albidoflavus J1074",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37644530",
+    "reference": "PMID: 37644530 / PMCID: PMC10466684",
     "gene_interventions": 2
   },
   {
@@ -11042,7 +11042,7 @@
     "strain_name": "C. glutamicum ∆fasR cg2692TTG CgLP12::(Ptac-pntAB-TrrnB) gX (pEKEx2-maqu2220)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37464396",
+    "reference": "PMID: 37464396 / PMCID: PMC10355004",
     "gene_interventions": 4
   },
   {
@@ -11063,7 +11063,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37375090",
+    "reference": "PMID: 37375090 / PMCID: PMC10303002",
     "gene_interventions": 0
   },
   {
@@ -11084,7 +11084,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37218844",
+    "reference": "PMID: 37218844 / PMCID: PMC10278174",
     "gene_interventions": 0
   },
   {
@@ -11107,7 +11107,7 @@
     "strain_name": "XH26/Δhom",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37322079",
+    "reference": "PMID: 37322079 / PMCID: PMC10272175",
     "gene_interventions": 1
   },
   {
@@ -11131,7 +11131,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37279234",
+    "reference": "PMID: 37279234 / PMCID: PMC10243626",
     "gene_interventions": 2
   },
   {
@@ -11152,7 +11152,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37233223",
+    "reference": "PMID: 37233223 / PMCID: PMC10219262",
     "gene_interventions": 0
   },
   {
@@ -11177,7 +11177,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37108948",
+    "reference": "PMID: 37108948 / PMCID: PMC10145311",
     "gene_interventions": 2
   },
   {
@@ -11207,7 +11207,7 @@
     "strain_name": "E. coli JM109",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37106602",
+    "reference": "PMID: 37106602 / PMCID: PMC10135841",
     "gene_interventions": 6
   },
   {
@@ -11232,7 +11232,7 @@
     "strain_name": "E. coli",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37016410",
+    "reference": "PMID: 37016410 / PMCID: PMC10071710",
     "gene_interventions": 3
   },
   {
@@ -11258,7 +11258,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36786915",
+    "reference": "PMID: 36786915 / PMCID: PMC10006044",
     "gene_interventions": 3
   },
   {
@@ -11283,7 +11283,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36859334",
+    "reference": "PMID: 36859334 / PMCID: PMC9979454",
     "gene_interventions": 2
   },
   {
@@ -11307,7 +11307,7 @@
     "strain_name": "SH20C",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36859288",
+    "reference": "PMID: 36859288 / PMCID: PMC9979517",
     "gene_interventions": 2
   },
   {
@@ -11330,7 +11330,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36838746",
+    "reference": "PMID: 36838746 / PMCID: PMC9963201",
     "gene_interventions": 1
   },
   {
@@ -11359,7 +11359,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36824492",
+    "reference": "PMID: 36824492 / PMCID: PMC9941373",
     "gene_interventions": 5
   },
   {
@@ -11382,7 +11382,7 @@
     "strain_name": "GXASR-49RSF",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36677495",
+    "reference": "PMID: 36677495 / PMCID: PMC9867144",
     "gene_interventions": 1
   },
   {
@@ -11406,7 +11406,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39283105",
+    "reference": "PMID: 39283105 / PMCID: PMC11497823",
     "gene_interventions": 2
   },
   {
@@ -11427,7 +11427,7 @@
     "strain_name": "B7-D9",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38379664",
+    "reference": "PMID: 38379664 / PMCID: PMC10874921",
     "gene_interventions": 0
   },
   {
@@ -11453,7 +11453,7 @@
     "strain_name": "SD108ΔPDC",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39506298",
+    "reference": "PMID: 39506298 / PMCID: PMC11718423",
     "gene_interventions": 3
   },
   {
@@ -11476,7 +11476,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39696377",
+    "reference": "PMID: 39696377 / PMCID: PMC11657626",
     "gene_interventions": 1
   },
   {
@@ -11499,7 +11499,7 @@
     "strain_name": "S19",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39686978",
+    "reference": "PMID: 39686978 / PMCID: PMC11648648",
     "gene_interventions": 1
   },
   {
@@ -11524,7 +11524,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39686976",
+    "reference": "PMID: 39686976 / PMCID: PMC11648629",
     "gene_interventions": 2
   },
   {
@@ -11556,7 +11556,7 @@
     "strain_name": "Escherichia coli BL21star(DE3)ΔlacZ",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39582160",
+    "reference": "PMID: 39582160 / PMCID: PMC11638949",
     "gene_interventions": 8
   },
   {
@@ -11585,7 +11585,7 @@
     "strain_name": "QSRZ609",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39590355",
+    "reference": "PMID: 39590355 / PMCID: PMC11592762",
     "gene_interventions": 6
   },
   {
@@ -11612,7 +11612,7 @@
     "strain_name": "NT24",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39596372",
+    "reference": "PMID: 39596372 / PMCID: PMC11594378",
     "gene_interventions": 5
   },
   {
@@ -11641,7 +11641,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39581972",
+    "reference": "PMID: 39581972 / PMCID: PMC11587636",
     "gene_interventions": 6
   },
   {
@@ -11673,7 +11673,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39543621",
+    "reference": "PMID: 39543621 / PMCID: PMC11566304",
     "gene_interventions": 8
   },
   {
@@ -11704,7 +11704,7 @@
     "strain_name": "E. coli 6K/pFF",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39523316",
+    "reference": "PMID: 39523316 / PMCID: PMC11552437",
     "gene_interventions": 8
   },
   {
@@ -11737,7 +11737,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39487765",
+    "reference": "PMID: 39487765 / PMCID: PMC11530997",
     "gene_interventions": 10
   },
   {
@@ -11762,7 +11762,7 @@
     "strain_name": "AROM3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39476177",
+    "reference": "PMID: 39476177 / PMCID: PMC11525245",
     "gene_interventions": 2
   },
   {
@@ -11783,7 +11783,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39443997",
+    "reference": "PMID: 39443997 / PMCID: PMC11515624",
     "gene_interventions": 0
   },
   {
@@ -11806,7 +11806,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39408575",
+    "reference": "PMID: 39408575 / PMCID: PMC11476194",
     "gene_interventions": 1
   },
   {
@@ -11833,7 +11833,7 @@
     "strain_name": "K. oxytoca KIV-7",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39367476",
+    "reference": "PMID: 39367476 / PMCID: PMC11452931",
     "gene_interventions": 4
   },
   {
@@ -11861,7 +11861,7 @@
     "strain_name": "WD20 and WD21",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39372007",
+    "reference": "PMID: 39372007 / PMCID: PMC11447709",
     "gene_interventions": 6
   },
   {
@@ -11894,7 +11894,7 @@
     "strain_name": "M1BHG",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39273688",
+    "reference": "PMID: 39273688 / PMCID: PMC11396004",
     "gene_interventions": 11
   },
   {
@@ -11920,7 +11920,7 @@
     "strain_name": "MG-P10",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39247693",
+    "reference": "PMID: 39247693 / PMCID: PMC11377314",
     "gene_interventions": 3
   },
   {
@@ -11945,7 +11945,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39223542",
+    "reference": "PMID: 39223542 / PMCID: PMC11370050",
     "gene_interventions": 2
   },
   {
@@ -11972,7 +11972,7 @@
     "strain_name": "C. tropicalis GJR-EW-tLS-04C",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39190181",
+    "reference": "PMID: 39190181 / PMCID: PMC11349783",
     "gene_interventions": 4
   },
   {
@@ -11999,7 +11999,7 @@
     "strain_name": "phage-resistant E. coli BW25113",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39174991",
+    "reference": "PMID: 39174991 / PMCID: PMC11340173",
     "gene_interventions": 3
   },
   {
@@ -12022,7 +12022,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39153079",
+    "reference": "PMID: 39153079 / PMCID: PMC11330383",
     "gene_interventions": 1
   },
   {
@@ -12043,7 +12043,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39113689",
+    "reference": "PMID: 39113689 / PMCID: PMC11305229",
     "gene_interventions": 0
   },
   {
@@ -12068,7 +12068,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39021361",
+    "reference": "PMID: 39021361 / PMCID: PMC11253141",
     "gene_interventions": 2
   },
   {
@@ -12095,7 +12095,7 @@
     "strain_name": "Po1g17",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38948667",
+    "reference": "PMID: 38948667 / PMCID: PMC11214311",
     "gene_interventions": 5
   },
   {
@@ -12118,7 +12118,7 @@
     "strain_name": "SST-302III-ST2",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38930507",
+    "reference": "PMID: 38930507 / PMCID: PMC11206123",
     "gene_interventions": 1
   },
   {
@@ -12147,7 +12147,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38927115",
+    "reference": "PMID: 38927115 / PMCID: PMC11201955",
     "gene_interventions": 6
   },
   {
@@ -12173,7 +12173,7 @@
     "strain_name": "Sp_Bc-Can001 ∆gal80",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38921419",
+    "reference": "PMID: 38921419 / PMCID: PMC11205050",
     "gene_interventions": 3
   },
   {
@@ -12212,7 +12212,7 @@
     "strain_name": "Z4",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38902758",
+    "reference": "PMID: 38902758 / PMCID: PMC11191272",
     "gene_interventions": 16
   },
   {
@@ -12233,7 +12233,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38898098",
+    "reference": "PMID: 38898098 / PMCID: PMC11186835",
     "gene_interventions": 0
   },
   {
@@ -12260,7 +12260,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38868610",
+    "reference": "PMID: 38868610 / PMCID: PMC11167392",
     "gene_interventions": 3
   },
   {
@@ -12291,7 +12291,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38792827",
+    "reference": "PMID: 38792827 / PMCID: PMC11124408",
     "gene_interventions": 8
   },
   {
@@ -12312,7 +12312,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38753083",
+    "reference": "PMID: 38753083 / PMCID: PMC11098985",
     "gene_interventions": 0
   },
   {
@@ -12335,7 +12335,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38711040",
+    "reference": "PMID: 38711040 / PMCID: PMC11071210",
     "gene_interventions": 1
   },
   {
@@ -12362,7 +12362,7 @@
     "strain_name": "S1009",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38704580",
+    "reference": "PMID: 38704580 / PMCID: PMC11069151",
     "gene_interventions": 4
   },
   {
@@ -12385,7 +12385,7 @@
     "strain_name": "BacAmp",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38708056",
+    "reference": "PMID: 38708056 / PMCID: PMC11066994",
     "gene_interventions": 1
   },
   {
@@ -12413,7 +12413,7 @@
     "strain_name": "HZ-T3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38676716",
+    "reference": "PMID: 38676716 / PMCID: PMC11055739",
     "gene_interventions": 5
   },
   {
@@ -12441,7 +12441,7 @@
     "strain_name": "CBIEbR",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38674747",
+    "reference": "PMID: 38674747 / PMCID: PMC11052027",
     "gene_interventions": 5
   },
   {
@@ -12471,7 +12471,7 @@
     "strain_name": "Bacillus subtilis 168",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38641799",
+    "reference": "PMID: 38641799 / PMCID: PMC11031953",
     "gene_interventions": 6
   },
   {
@@ -12503,7 +12503,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38634001",
+    "reference": "PMID: 38634001 / PMCID: PMC11021867",
     "gene_interventions": 10
   },
   {
@@ -12532,7 +12532,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38586602",
+    "reference": "PMID: 38586602 / PMCID: PMC10995274",
     "gene_interventions": 6
   },
   {
@@ -12559,7 +12559,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38549615",
+    "reference": "PMID: 38549615 / PMCID: PMC10972764",
     "gene_interventions": 3
   },
   {
@@ -12590,7 +12590,7 @@
     "strain_name": "modified Escherichia coli BL21 (DE3)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38500189",
+    "reference": "PMID: 38500189 / PMCID: PMC10949639",
     "gene_interventions": 8
   },
   {
@@ -12613,7 +12613,7 @@
     "strain_name": "HS12",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38496319",
+    "reference": "PMID: 38496319 / PMCID: PMC10940142",
     "gene_interventions": 1
   },
   {
@@ -12640,7 +12640,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38419731",
+    "reference": "PMID: 38419731 / PMCID: PMC10899681",
     "gene_interventions": 4
   },
   {
@@ -12681,7 +12681,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38402213",
+    "reference": "PMID: 38402213 / PMCID: PMC10894473",
     "gene_interventions": 18
   },
   {
@@ -12706,7 +12706,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38392791",
+    "reference": "PMID: 38392791 / PMCID: PMC10890390",
     "gene_interventions": 2
   },
   {
@@ -12741,7 +12741,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38183472",
+    "reference": "PMID: 38183472 / PMCID: PMC10771365",
     "gene_interventions": 11
   },
   {
@@ -12764,7 +12764,7 @@
     "strain_name": "E. coli BL21(DE3)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 42038704",
+    "reference": "PMID: 42038704 / PMCID: PMC13109341",
     "gene_interventions": 1
   },
   {
@@ -12789,7 +12789,7 @@
     "strain_name": "NJ-SQYY",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41982658",
+    "reference": "PMID: 41982658 / PMCID: PMC12967834",
     "gene_interventions": 2
   },
   {
@@ -12812,7 +12812,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41725899",
+    "reference": "PMID: 41725899 / PMCID: PMC12923921",
     "gene_interventions": 1
   },
   {
@@ -12843,7 +12843,7 @@
     "strain_name": "LN1",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41602956",
+    "reference": "PMID: 41602956 / PMCID: PMC12833624",
     "gene_interventions": 8
   },
   {
@@ -12868,7 +12868,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41585784",
+    "reference": "PMID: 41585784 / PMCID: PMC12830098",
     "gene_interventions": 2
   },
   {
@@ -12899,7 +12899,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41366679",
+    "reference": "PMID: 41366679 / PMCID: PMC12801476",
     "gene_interventions": 7
   },
   {
@@ -12925,7 +12925,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41497496",
+    "reference": "PMID: 41497496 / PMCID: PMC12767179",
     "gene_interventions": 3
   },
   {
@@ -12948,7 +12948,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41161633",
+    "reference": "PMID: 41161633 / PMCID: PMC12768388",
     "gene_interventions": 1
   },
   {
@@ -12975,7 +12975,7 @@
     "strain_name": "T08",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41480008",
+    "reference": "PMID: 41480008 / PMCID: PMC12754398",
     "gene_interventions": 4
   },
   {
@@ -12998,7 +12998,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41334914",
+    "reference": "PMID: 41334914 / PMCID: PMC12724218",
     "gene_interventions": 1
   },
   {
@@ -13022,7 +13022,7 @@
     "strain_name": "NZN111",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41416108",
+    "reference": "PMID: 41416108 / PMCID: PMC12710040",
     "gene_interventions": 2
   },
   {
@@ -13050,7 +13050,7 @@
     "strain_name": "SCJ-7",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41365538",
+    "reference": "PMID: 41365538 / PMCID: PMC12706149",
     "gene_interventions": 6
   },
   {
@@ -13078,7 +13078,7 @@
     "strain_name": "CHS2",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41359152",
+    "reference": "PMID: 41359152 / PMCID: PMC12689799",
     "gene_interventions": 5
   },
   {
@@ -13106,7 +13106,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41321598",
+    "reference": "PMID: 41321598 / PMCID: PMC12657337",
     "gene_interventions": 5
   },
   {
@@ -13138,7 +13138,7 @@
     "strain_name": "H107-06A",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41304216",
+    "reference": "PMID: 41304216 / PMCID: PMC12654299",
     "gene_interventions": 8
   },
   {
@@ -13166,7 +13166,7 @@
     "strain_name": "ΔHMX1_H2/3/12/13",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41271852",
+    "reference": "PMID: 41271852 / PMCID: PMC12638773",
     "gene_interventions": 5
   },
   {
@@ -13198,7 +13198,7 @@
     "strain_name": "R19",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41237125",
+    "reference": "PMID: 41237125 / PMCID: PMC12617950",
     "gene_interventions": 8
   },
   {
@@ -13229,7 +13229,7 @@
     "strain_name": "SM23",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40850369",
+    "reference": "PMID: 40850369 / PMCID: PMC12487648",
     "gene_interventions": 7
   },
   {
@@ -13254,7 +13254,7 @@
     "strain_name": "TR26",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41141488",
+    "reference": "PMID: 41141488 / PMCID: PMC12550331",
     "gene_interventions": 2
   },
   {
@@ -13277,7 +13277,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41127269",
+    "reference": "PMID: 41127269 / PMCID: PMC12539867",
     "gene_interventions": 1
   },
   {
@@ -13298,7 +13298,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41064976",
+    "reference": "PMID: 41064976 / PMCID: PMC12508785",
     "gene_interventions": 0
   },
   {
@@ -13324,7 +13324,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40948969",
+    "reference": "PMID: 40948969 / PMCID: PMC12425915",
     "gene_interventions": 3
   },
   {
@@ -13351,7 +13351,7 @@
     "strain_name": "ZYHT1, ZYSAL1, ZYSAL9+3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40668011",
+    "reference": "PMID: 40668011 / PMCID: PMC12366309",
     "gene_interventions": 4
   },
   {
@@ -13376,7 +13376,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40832440",
+    "reference": "PMID: 40832440 / PMCID: PMC12360414",
     "gene_interventions": 2
   },
   {
@@ -13397,7 +13397,7 @@
     "strain_name": "Km3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40760443",
+    "reference": "PMID: 40760443 / PMCID: PMC12320376",
     "gene_interventions": 0
   },
   {
@@ -13418,7 +13418,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40756073",
+    "reference": "PMID: 40756073 / PMCID: PMC12318264",
     "gene_interventions": 0
   },
   {
@@ -13441,7 +13441,7 @@
     "strain_name": "engineered strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40751251",
+    "reference": "PMID: 40751251 / PMCID: PMC12317478",
     "gene_interventions": 1
   },
   {
@@ -13466,7 +13466,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40751238",
+    "reference": "PMID: 40751238 / PMCID: PMC12317632",
     "gene_interventions": 2
   },
   {
@@ -13491,7 +13491,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40629954",
+    "reference": "PMID: 40629954 / PMCID: PMC12291582",
     "gene_interventions": 2
   },
   {
@@ -13517,7 +13517,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40642537",
+    "reference": "PMID: 40642537 / PMCID: PMC12241104",
     "gene_interventions": 3
   },
   {
@@ -13538,7 +13538,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40625853",
+    "reference": "PMID: 40625853 / PMCID: PMC12230084",
     "gene_interventions": 0
   },
   {
@@ -13563,7 +13563,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40615910",
+    "reference": "PMID: 40615910 / PMCID: PMC12226859",
     "gene_interventions": 2
   },
   {
@@ -13594,7 +13594,7 @@
     "strain_name": "E. coli Nissle 1917",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40559434",
+    "reference": "PMID: 40559434 / PMCID: PMC12194944",
     "gene_interventions": 7
   },
   {
@@ -13621,7 +13621,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40537910",
+    "reference": "PMID: 40537910 / PMCID: PMC12197807",
     "gene_interventions": 3
   },
   {
@@ -13650,7 +13650,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40537803",
+    "reference": "PMID: 40537803 / PMCID: PMC12177971",
     "gene_interventions": 6
   },
   {
@@ -13676,7 +13676,7 @@
     "strain_name": "DA-29",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40338089",
+    "reference": "PMID: 40338089 / PMCID: PMC12175537",
     "gene_interventions": 3
   },
   {
@@ -13703,7 +13703,7 @@
     "strain_name": "LGQ-17::3acb::stnYp-acbJ",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40367441",
+    "reference": "PMID: 40367441 / PMCID: PMC12123602",
     "gene_interventions": 4
   },
   {
@@ -13724,7 +13724,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40427658",
+    "reference": "PMID: 40427658 / PMCID: PMC12108618",
     "gene_interventions": 0
   },
   {
@@ -13745,7 +13745,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40243317",
+    "reference": "PMID: 40243317 / PMCID: PMC12093962",
     "gene_interventions": 0
   },
   {
@@ -13771,7 +13771,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40380140",
+    "reference": "PMID: 40380140 / PMCID: PMC12082891",
     "gene_interventions": 3
   },
   {
@@ -13795,7 +13795,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40355953",
+    "reference": "PMID: 40355953 / PMCID: PMC12070531",
     "gene_interventions": 2
   },
   {
@@ -13819,7 +13819,7 @@
     "strain_name": "O1322-6746",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40336833",
+    "reference": "PMID: 40336833 / PMCID: PMC12055833",
     "gene_interventions": 2
   },
   {
@@ -13843,7 +13843,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40103233",
+    "reference": "PMID: 40103233 / PMCID: PMC12012870",
     "gene_interventions": 2
   },
   {
@@ -13864,7 +13864,7 @@
     "strain_name": "B. subtilis 168 (BS168)",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40259323",
+    "reference": "PMID: 40259323 / PMCID: PMC12010548",
     "gene_interventions": 0
   },
   {
@@ -13891,7 +13891,7 @@
     "strain_name": "Y8412T4-",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40256493",
+    "reference": "PMID: 40256493 / PMCID: PMC12006985",
     "gene_interventions": 4
   },
   {
@@ -13927,7 +13927,7 @@
     "strain_name": "S. cerevisiae YC0707",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40248482",
+    "reference": "PMID: 40248482 / PMCID: PMC12002710",
     "gene_interventions": 12
   },
   {
@@ -13958,7 +13958,7 @@
     "strain_name": "AROM3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40188127",
+    "reference": "PMID: 40188127 / PMCID: PMC11971909",
     "gene_interventions": 7
   },
   {
@@ -13983,7 +13983,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39921326",
+    "reference": "PMID: 39921326 / PMCID: PMC11947988",
     "gene_interventions": 2
   },
   {
@@ -14009,7 +14009,7 @@
     "strain_name": "JHM805",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40128822",
+    "reference": "PMID: 40128822 / PMCID: PMC11934524",
     "gene_interventions": 3
   },
   {
@@ -14038,7 +14038,7 @@
     "strain_name": "AU18",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40072693",
+    "reference": "PMID: 40072693 / PMCID: PMC11904041",
     "gene_interventions": 6
   },
   {
@@ -14059,7 +14059,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40059136",
+    "reference": "PMID: 40059136 / PMCID: PMC11892284",
     "gene_interventions": 0
   },
   {
@@ -14082,7 +14082,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40051839",
+    "reference": "PMID: 40051839 / PMCID: PMC11882521",
     "gene_interventions": 1
   },
   {
@@ -14103,7 +14103,7 @@
     "strain_name": "Rci51-5/multi-sfxa101",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39994248",
+    "reference": "PMID: 39994248 / PMCID: PMC11850598",
     "gene_interventions": 0
   },
   {
@@ -14127,7 +14127,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39995681",
+    "reference": "PMID: 39995681 / PMCID: PMC11847659",
     "gene_interventions": 2
   },
   {
@@ -14152,7 +14152,7 @@
     "strain_name": "Z03",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39925943",
+    "reference": "PMID: 39925943 / PMCID: PMC11803839",
     "gene_interventions": 2
   },
   {
@@ -14178,7 +14178,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39841399",
+    "reference": "PMID: 39841399 / PMCID: PMC11754545",
     "gene_interventions": 3
   },
   {
@@ -14199,7 +14199,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39773299",
+    "reference": "PMID: 39773299 / PMCID: PMC11706156",
     "gene_interventions": 0
   },
   {
@@ -14227,7 +14227,7 @@
     "strain_name": "Priestia megaterium ATCC 14581",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39754105",
+    "reference": "PMID: 39754105 / PMCID: PMC11699682",
     "gene_interventions": 4
   },
   {
@@ -14253,7 +14253,7 @@
     "strain_name": "E. coli DH5α",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 21801353",
+    "reference": "PMID: 21801353 / PMCID: PMC3160355",
     "gene_interventions": 3
   },
   {
@@ -14278,7 +14278,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26448785",
+    "reference": "PMID: 26448785 / PMCID: PMC4596283",
     "gene_interventions": 2
   },
   {
@@ -14307,7 +14307,7 @@
     "strain_name": "E. coli W mutants",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26377568",
+    "reference": "PMID: 26377568 / PMCID: PMC4573293",
     "gene_interventions": 5
   },
   {
@@ -14336,7 +14336,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26260768",
+    "reference": "PMID: 26260768 / PMCID: PMC4531320",
     "gene_interventions": 5
   },
   {
@@ -14360,7 +14360,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27446238",
+    "reference": "PMID: 27446238 / PMCID: PMC4955270",
     "gene_interventions": 2
   },
   {
@@ -14389,7 +14389,7 @@
     "strain_name": "YL08",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28049530",
+    "reference": "PMID: 28049530 / PMCID: PMC5209907",
     "gene_interventions": 5
   },
   {
@@ -14412,7 +14412,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29983740",
+    "reference": "PMID: 29983740 / PMCID: PMC6016142",
     "gene_interventions": 1
   },
   {
@@ -14440,7 +14440,7 @@
     "strain_name": "YG5C4231",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29523149",
+    "reference": "PMID: 29523149 / PMCID: PMC5844117",
     "gene_interventions": 5
   },
   {
@@ -14465,7 +14465,7 @@
     "strain_name": "BD2",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31717929",
+    "reference": "PMID: 31717929 / PMCID: PMC6920873",
     "gene_interventions": 3
   },
   {
@@ -14496,7 +14496,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31824939",
+    "reference": "PMID: 31824939 / PMCID: PMC6881274",
     "gene_interventions": 7
   },
   {
@@ -14531,7 +14531,7 @@
     "strain_name": "E. coli BW25113",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31387584",
+    "reference": "PMID: 31387584 / PMCID: PMC6685171",
     "gene_interventions": 11
   },
   {
@@ -14564,7 +14564,7 @@
     "strain_name": "LP-8",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31023316",
+    "reference": "PMID: 31023316 / PMCID: PMC6482505",
     "gene_interventions": 10
   },
   {
@@ -14587,7 +14587,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30696431",
+    "reference": "PMID: 30696431 / PMCID: PMC6350385",
     "gene_interventions": 1
   },
   {
@@ -14627,7 +14627,7 @@
     "strain_name": "E. coli LJ110",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30662895",
+    "reference": "PMID: 30662895 / PMCID: PMC6328984",
     "gene_interventions": 16
   },
   {
@@ -14654,7 +14654,7 @@
     "strain_name": "E. coli LGE-ycfR",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34853817",
+    "reference": "PMID: 34853817 / PMCID: PMC8605246",
     "gene_interventions": 4
   },
   {
@@ -14677,7 +14677,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35336222",
+    "reference": "PMID: 35336222 / PMCID: PMC8948829",
     "gene_interventions": 1
   },
   {
@@ -14707,7 +14707,7 @@
     "strain_name": "M4, M5",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37511377",
+    "reference": "PMID: 37511377 / PMCID: PMC10380867",
     "gene_interventions": 7
   },
   {
@@ -14732,7 +14732,7 @@
     "strain_name": "DZ12",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37344799",
+    "reference": "PMID: 37344799 / PMCID: PMC10283192",
     "gene_interventions": 3
   },
   {
@@ -14763,7 +14763,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39438888",
+    "reference": "PMID: 39438888 / PMCID: PMC11494989",
     "gene_interventions": 7
   },
   {
@@ -14786,7 +14786,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38285614",
+    "reference": "PMID: 38285614 / PMCID: PMC10853766",
     "gene_interventions": 1
   },
   {
@@ -14812,7 +14812,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23300594",
+    "reference": "PMID: 23300594 / PMCID: PMC3530589",
     "gene_interventions": 3
   },
   {
@@ -14835,7 +14835,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24185848",
+    "reference": "PMID: 24185848 / PMCID: PMC3910993",
     "gene_interventions": 1
   },
   {
@@ -14868,7 +14868,7 @@
     "strain_name": "△cyoA△adhE△nuoA△ndh△pta△dld",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24147139",
+    "reference": "PMID: 24147139 / PMCID: PMC3798384",
     "gene_interventions": 9
   },
   {
@@ -14894,7 +14894,7 @@
     "strain_name": "YJM28",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23631625",
+    "reference": "PMID: 23631625 / PMCID: PMC3667116",
     "gene_interventions": 3
   },
   {
@@ -14919,7 +14919,7 @@
     "strain_name": "Pseudomonas putida DSM 12264",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25471523",
+    "reference": "PMID: 25471523 / PMCID: PMC4266966",
     "gene_interventions": 2
   },
   {
@@ -14949,7 +14949,7 @@
     "strain_name": "∆adiA, ∆speC, ∆speF, ∆argR, ∆argA mutant with high gene copy number of argA214 and argO",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25890272",
+    "reference": "PMID: 25890272 / PMCID: PMC4358701",
     "gene_interventions": 7
   },
   {
@@ -14970,7 +14970,7 @@
     "strain_name": "wild-type stain",
     "is_experimental": false,
     "source": "auto_extracted",
-    "reference": "PMID: 27996038",
+    "reference": "PMID: 27996038 / PMCID: PMC5172369",
     "gene_interventions": 0
   },
   {
@@ -14991,7 +14991,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27650330",
+    "reference": "PMID: 27650330 / PMCID: PMC5036000",
     "gene_interventions": 0
   },
   {
@@ -15018,7 +15018,7 @@
     "strain_name": "E. coli W3110 trpD9923",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27659593",
+    "reference": "PMID: 27659593 / PMCID: PMC5034560",
     "gene_interventions": 4
   },
   {
@@ -15047,7 +15047,7 @@
     "strain_name": "YJM33",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26786050",
+    "reference": "PMID: 26786050 / PMCID: PMC4719670",
     "gene_interventions": 6
   },
   {
@@ -15072,7 +15072,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28425205",
+    "reference": "PMID: 28425205 / PMCID: PMC5658605",
     "gene_interventions": 2
   },
   {
@@ -15095,7 +15095,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28548095",
+    "reference": "PMID: 28548095 / PMCID: PMC5458556",
     "gene_interventions": 1
   },
   {
@@ -15126,7 +15126,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28357546",
+    "reference": "PMID: 28357546 / PMCID: PMC5442254",
     "gene_interventions": 7
   },
   {
@@ -15149,7 +15149,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30030228",
+    "reference": "PMID: 30030228 / PMCID: PMC6146996",
     "gene_interventions": 1
   },
   {
@@ -15177,7 +15177,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29673223",
+    "reference": "PMID: 29673223 / PMCID: PMC5924561",
     "gene_interventions": 4
   },
   {
@@ -15201,7 +15201,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29386648",
+    "reference": "PMID: 29386648 / PMCID: PMC5792594",
     "gene_interventions": 2
   },
   {
@@ -15224,7 +15224,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31085637",
+    "reference": "PMID: 31085637 / PMCID: PMC6561195",
     "gene_interventions": 1
   },
   {
@@ -15248,7 +15248,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31699086",
+    "reference": "PMID: 31699086 / PMCID: PMC6839092",
     "gene_interventions": 2
   },
   {
@@ -15271,7 +15271,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30683746",
+    "reference": "PMID: 30683746 / PMCID: PMC6585493",
     "gene_interventions": 1
   },
   {
@@ -15294,7 +15294,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31462926",
+    "reference": "PMID: 31462926 / PMCID: PMC6708191",
     "gene_interventions": 1
   },
   {
@@ -15327,7 +15327,7 @@
     "strain_name": "NK-A11",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31219230",
+    "reference": "PMID: 31219230 / PMCID: PMC6680638",
     "gene_interventions": 10
   },
   {
@@ -15351,7 +15351,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31338122",
+    "reference": "PMID: 31338122 / PMCID: PMC6628500",
     "gene_interventions": 2
   },
   {
@@ -15372,7 +15372,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31159886",
+    "reference": "PMID: 31159886 / PMCID: PMC6547557",
     "gene_interventions": 0
   },
   {
@@ -15397,7 +15397,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30643175",
+    "reference": "PMID: 30643175 / PMCID: PMC6331559",
     "gene_interventions": 2
   },
   {
@@ -15422,7 +15422,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32479802",
+    "reference": "PMID: 32479802 / PMCID: PMC7501266",
     "gene_interventions": 2
   },
   {
@@ -15452,7 +15452,7 @@
     "strain_name": "Corynebacterium glutamicum BE strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33199604",
+    "reference": "PMID: 33199604 / PMCID: PMC7720191",
     "gene_interventions": 7
   },
   {
@@ -15478,7 +15478,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32096925",
+    "reference": "PMID: 32096925 / PMCID: PMC7936320",
     "gene_interventions": 3
   },
   {
@@ -15502,7 +15502,7 @@
     "strain_name": "L-2",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32117674",
+    "reference": "PMID: 32117674 / PMCID: PMC7021866",
     "gene_interventions": 2
   },
   {
@@ -15525,7 +15525,7 @@
     "strain_name": "E. coli W3110△4-P(H)CAI(H)SC",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32760446",
+    "reference": "PMID: 32760446 / PMCID: PMC7379832",
     "gene_interventions": 1
   },
   {
@@ -15550,7 +15550,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32224264",
+    "reference": "PMID: 32224264 / PMCID: PMC7232020",
     "gene_interventions": 2
   },
   {
@@ -15573,7 +15573,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 32561727",
+    "reference": "PMID: 32561727 / PMCID: PMC7305114",
     "gene_interventions": 1
   },
   {
@@ -15597,7 +15597,7 @@
     "strain_name": "engineered Escherichia coli strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31993378",
+    "reference": "PMID: 31993378 / PMCID: PMC6975068",
     "gene_interventions": 2
   },
   {
@@ -15620,7 +15620,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34689412",
+    "reference": "PMID: 34689412 / PMCID: PMC9049601",
     "gene_interventions": 1
   },
   {
@@ -15647,7 +15647,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33605546",
+    "reference": "PMID: 33605546 / PMCID: PMC8601197",
     "gene_interventions": 4
   },
   {
@@ -15668,7 +15668,7 @@
     "strain_name": "B0016-07",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34681116",
+    "reference": "PMID: 34681116 / PMCID: PMC8533518",
     "gene_interventions": 0
   },
   {
@@ -15695,7 +15695,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34567584",
+    "reference": "PMID: 34567584 / PMCID: PMC8456130",
     "gene_interventions": 4
   },
   {
@@ -15716,7 +15716,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34032018",
+    "reference": "PMID: 34032018 / PMCID: PMC8261500",
     "gene_interventions": 0
   },
   {
@@ -15739,7 +15739,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33877851",
+    "reference": "PMID: 33877851 / PMCID: PMC8154554",
     "gene_interventions": 1
   },
   {
@@ -15760,7 +15760,7 @@
     "strain_name": "engineered thermophilic acetogen M. thermoacetica",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33891189",
+    "reference": "PMID: 33891189 / PMCID: PMC8065083",
     "gene_interventions": 0
   },
   {
@@ -15786,7 +15786,7 @@
     "strain_name": "YLAA",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33717042",
+    "reference": "PMID: 33717042 / PMCID: PMC7947327",
     "gene_interventions": 3
   },
   {
@@ -15809,7 +15809,7 @@
     "strain_name": "FmeN3-TR1-alk5",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33692989",
+    "reference": "PMID: 33692989 / PMCID: PMC7937803",
     "gene_interventions": 1
   },
   {
@@ -15838,7 +15838,7 @@
     "strain_name": "MG1655-U7",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36157746",
+    "reference": "PMID: 36157746 / PMCID: PMC9494424",
     "gene_interventions": 6
   },
   {
@@ -15861,7 +15861,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35996146",
+    "reference": "PMID: 35996146 / PMCID: PMC9396866",
     "gene_interventions": 1
   },
   {
@@ -15884,7 +15884,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35213090",
+    "reference": "PMID: 35213090 / PMCID: PMC9151331",
     "gene_interventions": 1
   },
   {
@@ -15909,7 +15909,7 @@
     "strain_name": "C. glutamicum L-lysine producer strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35456781",
+    "reference": "PMID: 35456781 / PMCID: PMC9024752",
     "gene_interventions": 2
   },
   {
@@ -15944,7 +15944,7 @@
     "strain_name": "BT5ΔyiaEΔycdWΔyagE",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35402410",
+    "reference": "PMID: 35402410 / PMCID: PMC8989435",
     "gene_interventions": 11
   },
   {
@@ -15965,7 +15965,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35356524",
+    "reference": "PMID: 35356524 / PMCID: PMC8959459",
     "gene_interventions": 0
   },
   {
@@ -15990,7 +15990,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35336203",
+    "reference": "PMID: 35336203 / PMCID: PMC8949062",
     "gene_interventions": 2
   },
   {
@@ -16014,7 +16014,7 @@
     "strain_name": "BWD01, N05, N05S01",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35095813",
+    "reference": "PMID: 35095813 / PMCID: PMC8790024",
     "gene_interventions": 2
   },
   {
@@ -16035,7 +16035,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 35033081",
+    "reference": "PMID: 35033081 / PMCID: PMC8760833",
     "gene_interventions": 0
   },
   {
@@ -16056,7 +16056,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38030899",
+    "reference": "PMID: 38030899 / PMCID: PMC10686825",
     "gene_interventions": 0
   },
   {
@@ -16077,7 +16077,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37738435",
+    "reference": "PMID: 37738435 / PMCID: PMC10565888",
     "gene_interventions": 0
   },
   {
@@ -16107,7 +16107,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37198628",
+    "reference": "PMID: 37198628 / PMCID: PMC10193802",
     "gene_interventions": 7
   },
   {
@@ -16135,7 +16135,7 @@
     "strain_name": "ΔacoB1 mutant",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37200846",
+    "reference": "PMID: 37200846 / PMCID: PMC10185769",
     "gene_interventions": 4
   },
   {
@@ -16165,7 +16165,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37119332",
+    "reference": "PMID: 37119332 / PMCID: PMC10148934",
     "gene_interventions": 6
   },
   {
@@ -16189,7 +16189,7 @@
     "strain_name": "B. methanolicus MGA3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36965151",
+    "reference": "PMID: 36965151 / PMCID: PMC10128131",
     "gene_interventions": 2
   },
   {
@@ -16214,7 +16214,7 @@
     "strain_name": "BLA3",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37034987",
+    "reference": "PMID: 37034987 / PMCID: PMC10074574",
     "gene_interventions": 2
   },
   {
@@ -16239,7 +16239,7 @@
     "strain_name": "ZML-pdc-ldh",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36896016",
+    "reference": "PMID: 36896016 / PMCID: PMC9989019",
     "gene_interventions": 2
   },
   {
@@ -16262,7 +16262,7 @@
     "strain_name": "platform C. glutamicum chassis strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39475655",
+    "reference": "PMID: 39475655 / PMCID: PMC11551391",
     "gene_interventions": 1
   },
   {
@@ -16292,7 +16292,7 @@
     "strain_name": "M296E mutant",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39731342",
+    "reference": "PMID: 39731342 / PMCID: PMC11967857",
     "gene_interventions": 7
   },
   {
@@ -16315,7 +16315,7 @@
     "strain_name": "DPAN19/trc-ilvC V412A",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38524241",
+    "reference": "PMID: 38524241 / PMCID: PMC10959892",
     "gene_interventions": 1
   },
   {
@@ -16336,7 +16336,7 @@
     "strain_name": "pSCS constructs",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39467704",
+    "reference": "PMID: 39467704 / PMCID: PMC11637829",
     "gene_interventions": 0
   },
   {
@@ -16366,7 +16366,7 @@
     "strain_name": "DDLAOgS",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39550572",
+    "reference": "PMID: 39550572 / PMCID: PMC11569612",
     "gene_interventions": 6
   },
   {
@@ -16392,7 +16392,7 @@
     "strain_name": "Acinetobacter baylyi ADP1",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39555486",
+    "reference": "PMID: 39555486 / PMCID: PMC11568779",
     "gene_interventions": 3
   },
   {
@@ -16413,7 +16413,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39552760",
+    "reference": "PMID: 39552760 / PMCID: PMC11564786",
     "gene_interventions": 0
   },
   {
@@ -16441,7 +16441,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38898430",
+    "reference": "PMID: 38898430 / PMCID: PMC11186194",
     "gene_interventions": 4
   },
   {
@@ -16465,7 +16465,7 @@
     "strain_name": "pfk2Δ",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 41550853",
+    "reference": "PMID: 41550853 / PMCID: PMC12808500",
     "gene_interventions": 2
   },
   {
@@ -16493,7 +16493,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40601625",
+    "reference": "PMID: 40601625 / PMCID: PMC12260557",
     "gene_interventions": 5
   },
   {
@@ -16517,7 +16517,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40745325",
+    "reference": "PMID: 40745325 / PMCID: PMC12312307",
     "gene_interventions": 2
   },
   {
@@ -16543,7 +16543,7 @@
     "strain_name": "S. cerevisiae strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40186557",
+    "reference": "PMID: 40186557 / PMCID: PMC11971721",
     "gene_interventions": 3
   },
   {
@@ -16571,7 +16571,7 @@
     "strain_name": "FA-11",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40190727",
+    "reference": "PMID: 40190727 / PMCID: PMC11968058",
     "gene_interventions": 5
   },
   {
@@ -16597,7 +16597,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 39836325",
+    "reference": "PMID: 39836325 / PMCID: PMC11750901",
     "gene_interventions": 4
   },
   {
@@ -16629,7 +16629,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 40642378",
+    "reference": "PMID: 40642378 / PMCID: PMC12238450",
     "gene_interventions": 9
   },
   {
@@ -16661,7 +16661,7 @@
     "strain_name": "T21E mutant of pyruvate kinase Cdc19, Zwf1(-) strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 26016674",
+    "reference": "PMID: 26016674 / PMCID: PMC4458059",
     "gene_interventions": 8
   },
   {
@@ -16684,7 +16684,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33173005",
+    "reference": "PMID: 33173005 / PMCID: PMC7667031",
     "gene_interventions": 1
   },
   {
@@ -16707,7 +16707,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34741069",
+    "reference": "PMID: 34741069 / PMCID: PMC8571402",
     "gene_interventions": 1
   },
   {
@@ -16728,7 +16728,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25453111",
+    "reference": "PMID: 25453111 / PMCID: PMC4273373",
     "gene_interventions": 0
   },
   {
@@ -16755,7 +16755,7 @@
     "strain_name": "LM01, MZ02",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36627686",
+    "reference": "PMID: 36627686 / PMCID: PMC9830791",
     "gene_interventions": 5
   },
   {
@@ -16781,7 +16781,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38257977",
+    "reference": "PMID: 38257977 / PMCID: PMC10820320",
     "gene_interventions": 3
   },
   {
@@ -16812,7 +16812,7 @@
     "strain_name": "KM32",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38031061",
+    "reference": "PMID: 38031061 / PMCID: PMC10687855",
     "gene_interventions": 8
   },
   {
@@ -16840,7 +16840,7 @@
     "strain_name": "Δshc",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 37324717",
+    "reference": "PMID: 37324717 / PMCID: PMC10266222",
     "gene_interventions": 5
   },
   {
@@ -16863,7 +16863,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23133596",
+    "reference": "PMID: 23133596 / PMCID: PMC3487848",
     "gene_interventions": 1
   },
   {
@@ -16892,7 +16892,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29649589",
+    "reference": "PMID: 29649589 / PMCID: PMC6659395",
     "gene_interventions": 6
   },
   {
@@ -16916,7 +16916,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30337957",
+    "reference": "PMID: 30337957 / PMCID: PMC6180651",
     "gene_interventions": 2
   },
   {
@@ -16939,7 +16939,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30709396",
+    "reference": "PMID: 30709396 / PMCID: PMC6359773",
     "gene_interventions": 1
   },
   {
@@ -16963,7 +16963,7 @@
     "strain_name": "engineered E. coli strain that produces lycopene",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31924615",
+    "reference": "PMID: 31924615 / PMCID: PMC7054082",
     "gene_interventions": 2
   },
   {
@@ -16990,7 +16990,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 34512681",
+    "reference": "PMID: 34512681 / PMCID: PMC8427143",
     "gene_interventions": 4
   },
   {
@@ -17014,7 +17014,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33805131",
+    "reference": "PMID: 33805131 / PMCID: PMC8064071",
     "gene_interventions": 2
   },
   {
@@ -17037,7 +17037,7 @@
     "strain_name": "Synechococcus elongatus UTEX 2973",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 33659180",
+    "reference": "PMID: 33659180 / PMCID: PMC7890178",
     "gene_interventions": 1
   },
   {
@@ -17058,7 +17058,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36545109",
+    "reference": "PMID: 36545109 / PMCID: PMC9756418",
     "gene_interventions": 0
   },
   {
@@ -17085,7 +17085,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22492444",
+    "reference": "PMID: 22492444 / PMCID: PMC3370505",
     "gene_interventions": 4
   },
   {
@@ -17116,7 +17116,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24610848",
+    "reference": "PMID: 24610848 / PMCID: PMC4018925",
     "gene_interventions": 8
   },
   {
@@ -17141,7 +17141,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 27810393",
+    "reference": "PMID: 27810393 / PMCID: PMC5249241",
     "gene_interventions": 2
   },
   {
@@ -17162,7 +17162,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 28827602",
+    "reference": "PMID: 28827602 / PMCID: PMC5566326",
     "gene_interventions": 0
   },
   {
@@ -17185,7 +17185,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30232266",
+    "reference": "PMID: 30232266 / PMCID: PMC6176597",
     "gene_interventions": 1
   },
   {
@@ -17208,7 +17208,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30294315",
+    "reference": "PMID: 30294315 / PMCID: PMC6158457",
     "gene_interventions": 1
   },
   {
@@ -17233,7 +17233,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30100899",
+    "reference": "PMID: 30100899 / PMCID: PMC6072979",
     "gene_interventions": 2
   },
   {
@@ -17256,7 +17256,7 @@
     "strain_name": "C. glutamicum DelAro5",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 29753327",
+    "reference": "PMID: 29753327 / PMCID: PMC5948850",
     "gene_interventions": 1
   },
   {
@@ -17282,7 +17282,7 @@
     "strain_name": "ScCGT1-P164T",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36242071",
+    "reference": "PMID: 36242071 / PMCID: PMC9563126",
     "gene_interventions": 3
   },
   {
@@ -17311,7 +17311,7 @@
     "strain_name": "shinorine producing yeast strain",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38725068",
+    "reference": "PMID: 38725068 / PMCID: PMC11080194",
     "gene_interventions": 5
   },
   {
@@ -17340,7 +17340,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 38206123",
+    "reference": "PMID: 38206123 / PMCID: PMC10832554",
     "gene_interventions": 5
   },
   {
@@ -17363,7 +17363,7 @@
     "strain_name": "Leuconostoc citreum 95",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23241984",
+    "reference": "PMID: 23241984 / PMCID: PMC3591954",
     "gene_interventions": 1
   },
   {
@@ -17396,7 +17396,7 @@
     "strain_name": "PM1",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25281374",
+    "reference": "PMID: 25281374 / PMCID: PMC4249216",
     "gene_interventions": 10
   },
   {
@@ -17419,7 +17419,7 @@
     "strain_name": "CEN.PK2",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 22247290",
+    "reference": "PMID: 22247290 / PMCID: PMC3271868",
     "gene_interventions": 1
   },
   {
@@ -17444,7 +17444,7 @@
     "strain_name": "YCF-002, YCF-005, YCF-AD",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 24282652",
+    "reference": "PMID: 24282652 / PMCID: PMC3826331",
     "gene_interventions": 2
   },
   {
@@ -17465,7 +17465,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25149518",
+    "reference": "PMID: 25149518 / PMCID: PMC4249056",
     "gene_interventions": 0
   },
   {
@@ -17498,7 +17498,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 30842758",
+    "reference": "PMID: 30842758 / PMCID: PMC6391936",
     "gene_interventions": 10
   },
   {
@@ -17524,7 +17524,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 31956504",
+    "reference": "PMID: 31956504 / PMCID: PMC6957783",
     "gene_interventions": 3
   },
   {
@@ -17545,7 +17545,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 36192797",
+    "reference": "PMID: 36192797 / PMCID: PMC9528160",
     "gene_interventions": 0
   },
   {
@@ -17566,7 +17566,7 @@
     "strain_name": null,
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 23945710",
+    "reference": "PMID: 23945710 / PMCID: PMC3744081",
     "gene_interventions": 0
   },
   {
@@ -17592,7 +17592,7 @@
     "strain_name": "SGSB105",
     "is_experimental": true,
     "source": "auto_extracted",
-    "reference": "PMID: 25329548",
+    "reference": "PMID: 25329548 / PMCID: PMC4203659",
     "gene_interventions": 3
   }
 ]
